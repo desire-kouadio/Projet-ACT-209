@@ -60,7 +60,9 @@ OPENAI_API_KEY=your_openai_api_key
 ## Lancement
 
 ```bash
-streamlit run app/streamlit_app.py
+python3 scripts/index_documents.py # indexe les PDFs
+streamlit run app/streamlit_app.py # lancer la démo
+python3 scripts/run_evaluation.py # évaluer les modèles.
 ```
 
 ## Technologies

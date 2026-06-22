@@ -1,0 +1,1244 @@
+question,contract_type,difficulty,model,answer,latency_ms,tokens_input,tokens_output,num_sources,avg_retrieval_score,faithfulness,relevancy,completeness,insurance_accuracy,judge_justification
+Quel est le délai de déclaration de sinistre en assurance habitation ?,mrh,facile,gpt-4o-mini,"Le délai de déclaration de sinistre en assurance habitation varie selon la nature du sinistre. Selon les extraits fournis :
+
+1. **Harmonie Mutuelle** indique que pour un vol ou une tentative de vol des biens, le sinistre doit être déclaré dans un délai de 2 jours ouvrés à compter de la connaissance de l'événement (Source 1 — Harmonie Mutuelle — mrh).
+
+2. **MAAF** précise également que pour un vol, le sinistre doit être déclaré dans les 2 jours ouvrés suivant la prise de connaissance (Source 2 — MAAF — mrh).
+
+3. Pour d'autres types de sinistres, **MAIF** stipule que tout événement susceptible de mettre en jeu l’une des garanties souscrites doit être déclaré dans les 5 jours ouvrés de la date à laquelle vous en avez eu connaissance (Source 3 — MAIF — auto).
+
+4. **MACIF** mentionne également un délai de 5 jours ouvrés pour déclarer un sinistre, sauf pour un vol où le délai est de 2 jours ouvrés (Source 5 — MACIF — auto).
+
+En résumé, pour un vol, le délai de déclaration est de 2 jours ouvrés, tandis que pour d'autres sinistres, il est de 5 jours ouvrés.",4257.796500001859,762,273,5,0.7251264691352844,3,5,4,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle omet de mentionner le délai spécifique pour les catastrophes naturelles, qui est de 30 jours après la publication de l'arrêté, comme indiqué dans les sources. La réponse est pertinente car elle répond directement à la question posée en détaillant les délais pour différents types de sinistres. Cependant, elle n'est pas complètement exhaustive car elle ne couvre pas le cas des catastrophes naturelles. La précision assurantielle est correcte pour les délais mentionnés, mais l'omission du délai pour les catastrophes naturelles réduit légèrement la note."
+Quelles sont les exclusions de garantie pour un dégât des eaux en MRH ?,mrh,moyen,gpt-4o-mini,"Les exclusions de garantie pour un dégât des eaux en Multirisque Habitation (MRH) sont les suivantes :
+
+1. **Engorgement des chéneaux et gouttières** : Les dommages causés par l'engorgement des chéneaux et gouttières du fait de l'absence de nettoyage ne sont pas couverts (Source 2 — MAAF — mrh).
+
+2. **Défaut d'entretien** : Les dommages résultant de l'absence ou du décollement des joints d’étanchéité entre ouvertures et maçonneries, ainsi que le décollement des rives, faitages, solins, entourages et chapeaux de cheminées, ne sont pas garantis (Source 2 — MAAF — mrh).
+
+3. **Fuites de canalisations encastrées** : La surconsommation d’eau due à une fuite d’une canalisation encastrée ou enterrée dans un bâtiment assuré est également exclue (Source 5 — MAAF — mrh).
+
+4. **Responsabilité d'un tiers** : La garantie ne peut être mise en jeu qu’après identification d'un tiers responsable contre lequel l’assureur a un droit de recours (Source 4 — Harmonie Mutuelle — mrh).
+
+Ces exclusions doivent être prises en compte lors de la déclaration d'un sinistre lié à un dégât des eaux.",2569.718760998512,886,288,5,0.6475081086158753,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant les exclusions spécifiques telles que l'engorgement des chéneaux, le défaut d'entretien, les fuites de canalisations encastrées, et la responsabilité d'un tiers. Elle est directement pertinente à la question posée, couvrant tous les aspects des exclusions de garantie pour un dégât des eaux en MRH. Les termes et concepts d'assurance sont utilisés correctement, sans erreurs."
+Comment fonctionne la franchise en assurance multirisque habitation ?,mrh,facile,gpt-4o-mini,"La franchise en assurance multirisque habitation fonctionne de la manière suivante :
+
+1. **Montant de la franchise** : Le montant de la franchise générale de votre contrat est spécifié dans vos conditions particulières. Cela signifie que la franchise peut varier en fonction des termes de votre contrat spécifique (Source 1 — MACSF — mrh).
+
+2. **Délai d'application** : Le délai pour l'application de la franchise ne court pas en cas de réticence, omission, déclaration fausse ou inexacte sur le risque couru. Cela implique que si l'assureur découvre des informations incorrectes fournies par l'assuré, cela peut affecter le moment où la franchise sera appliquée (Source 1 — MACSF — mrh).
+
+En résumé, la franchise est un montant qui reste à la charge de l'assuré en cas de sinistre, et son application peut être influencée par la véracité des informations fournies lors de la souscription du contrat.",2339.6391670030425,717,201,5,0.6086961627006531,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources, mais elle contient des imprécisions. Par exemple, elle mentionne un 'délai d'application' de la franchise qui n'est pas clairement expliqué dans les sources. La pertinence est partielle car la réponse ne couvre pas tous les aspects de la franchise, comme le fait qu'elle peut être fixe ou proportionnelle. La complétude est moyenne car elle ne mentionne pas ces détails importants. Enfin, la précision assurantielle est correcte mais pourrait être améliorée en expliquant mieux les types de franchises et leur application."
+Le contrat MRH couvre-t-il les dommages causés par un animal domestique ?,mrh,moyen,gpt-4o-mini,"Le contrat MRH de la MAAF couvre effectivement les dommages causés par des animaux, mais il y a des restrictions à prendre en compte. Selon l'extrait de la Source 1, la garantie inclut les dommages matériels et immatériels causés aux voisins et autres tiers par un sinistre lié à un animal. Cependant, il est précisé que les chiens de première catégorie (chiens d'attaque) et de deuxième catégorie (chiens de garde et de défense) sont exclus de la garantie, comme indiqué dans la Source 3.
+
+En résumé, les dommages causés par des animaux domestiques peuvent être couverts, mais il est essentiel de vérifier que l'animal en question ne fait pas partie des catégories exclues. 
+
+Sources :
+- MAAF — mrh (Source 1)
+- MAAF — mrh (Source 3)",2435.630232997937,817,176,5,0.603566026687622,3,5,3,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle présente quelques imprécisions. Par exemple, elle mentionne que les dommages causés par des animaux sont couverts, mais ne précise pas que cela s'applique uniquement aux animaux de compagnie, comme les chiens et chats, et sous certaines conditions (vaccinations à jour). La pertinence est élevée car la réponse traite directement de la question posée. Cependant, la complétude est moyenne car elle ne couvre pas tous les aspects, notamment les conditions spécifiques pour que les animaux soient couverts. La précision assurantielle est bonne, mais pourrait être améliorée en précisant les conditions de couverture pour les animaux domestiques."
+Quelles sont les garanties obligatoires en assurance habitation ?,mrh,facile,gpt-4o-mini,"Les extraits fournis ne précisent pas explicitement quelles sont les garanties obligatoires en assurance habitation. Cependant, il est mentionné que certaines garanties sont incluses dans les formules d'assurance habitation, comme les garanties contre les émeutes et mouvements populaires, la perte d'usage, et la responsabilité civile pour la location occasionnelle (Source 3 — MAAF — mrh).
+
+Il est également indiqué que des garanties telles que les dommages matériels aux bâtiments et à leur contenu sont couvertes, mais cela ne signifie pas nécessairement qu'elles sont obligatoires (Source 2 — MAAF — mrh).
+
+En résumé, cette information ne figure pas dans les documents indexés concernant les garanties obligatoires spécifiques en assurance habitation.",1947.6369740004884,786,147,5,0.6681001663208008,5,4,3,4,"La réponse du chatbot est fidèle aux sources fournies, car elle indique que les extraits ne précisent pas explicitement les garanties obligatoires. Cependant, elle mentionne certaines garanties incluses dans les formules, ce qui est pertinent mais pas directement lié à la question des garanties obligatoires. La réponse est partiellement complète car elle ne couvre pas tous les aspects de la question, notamment les obligations spécifiques pour les locataires et propriétaires. La précision assurantielle est globalement correcte, mais elle pourrait être améliorée en mentionnant les obligations légales spécifiques pour les locataires et propriétaires."
+Comment est calculée l'indemnisation en cas de vol dans un logement assuré ?,mrh,moyen,gpt-4o-mini,"En cas de vol dans un logement assuré, l'indemnisation est soumise à certaines conditions spécifiques. Selon le contrat de la MAAF, si les protections de l'habitation ne sont pas conformes au niveau indiqué dans les conditions particulières et que ce défaut a facilité la réalisation du sinistre, l'indemnité est limitée à 20% des capitaux assurés pour l'habitation et les dépendances à la même adresse. Pour les dépendances situées à une autre adresse mais dans la même commune, l'indemnité est également limitée à 20% du plafond prévu au tableau des garanties (Source 1 — MAAF — mrh).
+
+Il est donc essentiel de s'assurer que les protections de l'habitation respectent les exigences stipulées dans le contrat pour éviter une réduction significative de l'indemnisation en cas de vol. 
+
+Cette information ne figure pas dans les documents indexés concernant d'autres aspects de l'indemnisation pour le vol dans un logement.",2094.8156049998943,755,201,5,0.6256149411201477,3,3,2,3,"La réponse du chatbot est partiellement fidèle aux sources fournies, mentionnant correctement les limitations d'indemnisation en cas de non-conformité des protections. Cependant, elle omet des détails importants sur le calcul de l'indemnisation, tels que la valeur de remplacement, le coefficient de vétusté, les plafonds par catégorie de biens et la franchise, qui sont des éléments typiques dans ce contexte mais non mentionnés dans les sources. La pertinence est partielle car elle ne couvre pas tous les aspects de la question posée. La complétude est faible car elle ne traite pas des aspects essentiels du calcul de l'indemnisation. La précision assurantielle est globalement correcte, mais manque de détails sur les pratiques courantes d'indemnisation."
+Que couvre la garantie catastrophe naturelle en MRH ?,mrh,facile,gpt-4o-mini,"La garantie catastrophe naturelle en assurance multirisque habitation (MRH) couvre principalement les conséquences pécuniaires des dommages à l’habitation et à vos biens à usage d’habitation. Cela inclut également les frais de relogement d’urgence des personnes dont la résidence principale est rendue impropre à cause de ces dommages. 
+
+Plus précisément, la garantie s'applique aux dommages causés pour des raisons de sécurité ou de salubrité, résultant d'événements naturels reconnus comme catastrophes naturelles. Ces événements doivent être constatés par un arrêté interministériel publié au Journal Officiel de la République française (Source 3 — MACSF — mrh).
+
+Il est également important de noter que les dommages matériels directs non assurables ayant pour cause déterminante l’intensité anormale d’un agent naturel sont couverts, à condition que les mesures habituelles pour prévenir ces dommages n’aient pu être prises ou n’aient pas permis d’éviter leur survenance (Source 5 — MACSF — mrh).
+
+En résumé, la garantie catastrophe naturelle en MRH couvre les dommages matériels et les frais de relogement liés à des événements naturels reconnus, sous certaines conditions.",2701.9047969952226,824,244,5,0.6584488391876221,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant les dommages matériels directs et les frais de relogement d'urgence, ainsi que la nécessité d'un arrêté interministériel pour constater l'état de catastrophe naturelle. Elle est pertinente car elle répond directement à la question posée sur la couverture de la garantie catastrophe naturelle en MRH. La réponse est complète, couvrant tous les aspects importants tels que les conditions de couverture et les types de dommages couverts. Enfin, la terminologie et les concepts d'assurance sont utilisés correctement, sans erreurs."
+Quels sont les recours de l'assureur en cas de sinistre MRH ?,mrh,difficile,gpt-4o-mini,"En cas de sinistre dans le cadre d'un contrat d'assurance Multirisques Habitation (MRH), les recours de l'assureur peuvent être décrits comme suit :
+
+1. **Recours en remboursement** : Si l'assuré est responsable du sinistre, l'assureur peut exercer un recours contre lui pour récupérer les sommes qu'il a versées ou mises en réserve pour indemniser les victimes. Cela signifie que l'assureur paie d'abord l'indemnité pour le compte de l'assuré responsable, puis peut demander le remboursement de ces sommes. Cette information provient de la MAIF, contrat auto (Source 1).
+
+2. **Évaluation des dommages** : Dans le cadre de la gestion des sinistres, l'assureur peut évaluer les dommages et les objets mobiliers concernés. Si une réparation est possible, l'assureur paie le montant des réparations, mais il peut également exercer un recours contre le cocontractant si la responsabilité de ce dernier est assurée, même si l'assuré a renoncé à son droit de recours. Cela est mentionné dans les extraits de MAAF concernant les contrats MRH (Source 3 et Source 4).
+
+3. **Mesures conservatoires** : L'assuré doit prendre des mesures conservatoires pour limiter les conséquences du sinistre. Bien que cela ne soit pas directement un recours de l'assureur, c'est une obligation de l'assuré qui peut influencer la gestion du sinistre par l'assureur (Source 4).
+
+En résumé, les recours de l'assureur en cas de sinistre MRH incluent la possibilité de récupérer les sommes versées auprès de l'assuré responsable et d'évaluer les dommages pour déterminer les réparations à effectuer. Les obligations de l'assuré en matière de mesures conservatoires sont également à prendre en compte.",3421.489015003317,798,382,5,0.6229845762252808,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources fournies, mais elle contient quelques imprécisions. Par exemple, elle mentionne des informations provenant de la MAIF et de la MAAF sans distinction claire, ce qui peut prêter à confusion. La pertinence est partielle car la réponse ne mentionne pas le recours subrogatoire, qui est un aspect important des recours de l'assureur en cas de sinistre MRH. La complétude est moyenne car la réponse couvre certains aspects des recours, mais omet des éléments clés comme la nullité du contrat ou la réduction proportionnelle en cas de fausse déclaration. Enfin, la précision assurantielle est correcte dans l'ensemble, mais l'absence de mention du recours subrogatoire et des conséquences d'une fausse déclaration limite la note."
+Comment résilier un contrat d'assurance habitation ?,mrh,facile,gpt-4o-mini,"Pour résilier un contrat d'assurance habitation, plusieurs options sont disponibles selon les assureurs :
+
+1. **Harmonie Mutuelle** : Vous pouvez résilier votre contrat en cas de changement qui aggrave le risque, notamment si l'assureur vous propose une hausse de la prime. Vous avez alors 30 jours pour accepter la nouvelle prime ou mettre fin au contrat par lettre recommandée adressée à votre dernier domicile connu (Source 1 — Harmonie Mutuelle — mrh).
+
+2. **MAAF** : Vous pouvez mettre un terme à votre contrat à tout moment si l'assureur n'a pas envoyé de notification d'échéance annuelle rappelant la date limite de résiliation. La résiliation peut se faire par déclaration auprès des conseillers, en agence ou par téléphone, ou par lettre ou support durable (e-mail, espace client sur maaf.fr, application mobile) (Source 2 — MAAF — mrh et Source 4 — MAAF — mrh).
+
+3. **MAIF** : La résiliation peut être effectuée à tout moment après un délai d'un an à compter de la première souscription. Il est également possible de résilier chaque année au 31 décembre avec un préavis de deux mois. En cas de changement de domicile, de situation ou d'autres événements significatifs, vous pouvez résilier le contrat si ces changements entraînent une réelle modification des risques assurés (Source 5 — MAIF — auto).
+
+En résumé, la méthode de résiliation dépend de l'assureur et des circonstances entourant le contrat.",2801.8712869961746,825,319,5,0.6631218433380127,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources, mais elle mentionne des assureurs spécifiques (Harmonie Mutuelle, MAAF, MAIF) sans que toutes ces informations soient présentes dans les sources fournies. La pertinence est partielle car la réponse ne couvre pas tous les aspects généraux de la résiliation d'un contrat d'assurance habitation, comme la loi Hamon, qui permet la résiliation après un an sans motif. La complétude est moyenne car elle mentionne plusieurs cas de résiliation mais manque d'exhaustivité sur les options générales. La précision assurantielle est correcte mais pourrait être améliorée en incluant des informations plus générales et pertinentes pour tous les assureurs."
+La garantie bris de glace couvre-t-elle les panneaux solaires en MRH ?,mrh,difficile,gpt-4o-mini,"La garantie bris de glace en MRH (Multirisque Habitation) couvre effectivement les panneaux solaires, mais cela dépend de la formule souscrite. Selon l'extrait de contrat de la MACSF, la garantie bris de glace renforcé pour la formule Excellence inclut les panneaux solaires et photovoltaïques montés sur châssis scellés au sol. 
+
+Voici le passage pertinent : ""La garantie est étendue pour la formule Excellence [...] aux panneaux solaires et photovoltaïques en toiture ou montés sur châssis scellés au sol"" (Source 3 — MACSF — mrh).
+
+En résumé, si vous avez souscrit à la formule Excellence, les panneaux solaires sont couverts par la garantie bris de glace. Si ce n'est pas le cas, cette information ne figure pas dans les documents indexés.",2052.60143000487,850,176,5,0.6202555894851685,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, notamment en citant correctement l'extension de la garantie bris de glace pour les panneaux solaires dans la formule Excellence. Elle est pertinente car elle répond directement à la question posée concernant la couverture des panneaux solaires en MRH. La réponse est complète, couvrant les conditions spécifiques de la couverture. Enfin, la terminologie et les concepts d'assurance sont utilisés avec précision, sans erreurs."
+Quelles sont les conditions pour bénéficier de la garantie assistance en MRH ?,mrh,moyen,gpt-4o-mini,"Pour bénéficier de la garantie assistance en Multirisques Habitation (MRH), plusieurs conditions doivent être respectées :
+
+1. **Type de contrat** : Il est nécessaire que le contrat d’assurance soit un contrat d’assurance Multirisques Habitation (MRH) qui couvre des résidences principales ou secondaires. Cette condition est précisée dans l'extrait de Harmonie Mutuelle (Source 2).
+
+2. **Mention de la garantie** : La garantie d'assistance doit être spécifiquement mentionnée dans les conditions particulières du contrat. Cela est également souligné dans l'extrait de MACSF (Source 4).
+
+3. **Mise en œuvre des prestations** : Les prestations d’assistance sont mises en œuvre par IMA ASSURANCES, et il est nécessaire de les contacter pour bénéficier de ces prestations (Source 1 et Source 2).
+
+En résumé, pour bénéficier de la garantie assistance en MRH, il faut avoir un contrat MRH avec la garantie d'assistance spécifiquement mentionnée, et il est nécessaire de contacter IMA ASSURANCES pour la mise en œuvre des prestations. 
+
+Sources :
+- Harmonie Mutuelle — MRH (Source 1 et 2)
+- MACSF — MRH (Source 4)",2352.324090003094,699,255,5,0.6414657354354858,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources, mais elle contient quelques imprécisions. Par exemple, elle mentionne Harmonie Mutuelle et MACSF, alors que les sources ne les mentionnent pas explicitement. La pertinence est partielle car la réponse ne couvre pas tous les aspects de la garantie assistance, comme les types de sinistres couverts ou les prestations spécifiques comme le relogement temporaire. La complétude est moyenne car elle ne mentionne pas les détails des prestations d'assistance en cas de sinistre. Enfin, la précision assurantielle est correcte, mais pourrait être améliorée en précisant les prestations typiques de l'assistance MRH."
+Comment déclarer un sinistre dégât des eaux avec le constat amiable ?,mrh,facile,gpt-4o-mini,"Pour déclarer un sinistre dégât des eaux, voici la procédure à suivre :
+
+1. **Identification de la cause** : Il est recommandé de contacter le voisin concerné pour identifier la cause de la fuite ou le propriétaire du logement s'il n'est pas occupé. Il est également conseillé de prendre des photos des dégâts (Source 1 — Harmonie Mutuelle — mrh).
+
+2. **Déclaration du sinistre** : Vous devez contacter VYV CONSEIL pour déclarer le dégât des eaux dans les 5 jours ouvrés suivant la constatation du sinistre. Si un tiers est impliqué, il est nécessaire d'indiquer ses coordonnées ainsi que celles de son assureur (Source 1 — Harmonie Mutuelle — mrh).
+
+3. **Rédaction du constat amiable** : Bien que les extraits fournis ne détaillent pas spécifiquement la rédaction d'un constat amiable pour un dégât des eaux, il est généralement conseillé de le faire si cela est possible. Pour des sinistres liés à des accidents matériels de circulation, la MACIF mentionne que des informations et conseils pour la rédaction d'un constat amiable sont disponibles (Source 3 — MACIF — auto). 
+
+4. **Attente de l'accord avant réparations** : Il est important de noter que vous devez attendre l'accord de votre assureur avant d'effectuer toute réparation ou remplacement des éléments endommagés. Cela permet à l'assureur de constater la réalité, les causes et l'étendue du sinistre (Source 5 — MACIF — auto).
+
+En résumé, pour déclarer un sinistre dégât des eaux, contactez votre assureur dans les délais impartis, identifiez la cause, et assurez-vous de suivre les procédures de déclaration et d'attendre l'accord avant d'effectuer des réparations.",3437.737043001107,786,377,5,0.6424944877624512,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources fournies, mais elle manque de précision sur l'utilisation spécifique du constat amiable pour un dégât des eaux, qui n'est pas explicitement couvert dans les sources. La pertinence est partielle car la réponse ne répond pas directement à la question sur le constat amiable, se concentrant davantage sur la déclaration du sinistre en général. La complétude est moyenne car elle couvre les étapes générales de déclaration mais omet des détails spécifiques sur le constat amiable. Enfin, la précision assurantielle est correcte mais pourrait être améliorée en précisant le rôle du constat amiable dans ce contexte spécifique."
+La responsabilité civile MRH couvre-t-elle les dommages lors d'un déménagement ?,mrh,moyen,gpt-4o-mini,"Oui, la responsabilité civile MRH couvre les dommages qui peuvent survenir lors d'un déménagement. Selon les extraits fournis, les conséquences pécuniaires de la responsabilité civile de l’assuré peuvent être engagées en cas de dommages corporels ou matériels causés à un tiers pendant la durée du déménagement. Cela inclut également les dommages causés par une personne portant bénévolement assistance à l’assuré (Source 1 — MAAF — mrh).
+
+De plus, il est mentionné que la protection juridique inclut une assistance en cas de litige résultant d’un manquement survenu pendant la durée des garanties, ce qui peut également être pertinent lors d'un déménagement (Source 2 — MAAF — mrh).
+
+Ainsi, la responsabilité civile est bien couverte lors d'un déménagement, tant pour les dommages causés à des tiers que pour les litiges éventuels.",1965.4254669949296,792,184,5,0.6272784471511841,4,4,3,4,"La réponse du chatbot est globalement fidèle aux sources, mentionnant correctement que la responsabilité civile MRH couvre les dommages causés à des tiers lors d'un déménagement. Cependant, elle omet de préciser que cette couverture ne s'applique pas si un déménageur professionnel est impliqué, ce qui est une information cruciale pour la complétude et la précision assurantielle. La pertinence est bonne car la réponse est en grande partie alignée avec la question posée."
+Que se passe-t-il si l'assuré ne paie pas sa prime MRH ?,mrh,moyen,gpt-4o-mini,"Si l'assuré ne paie pas sa prime d'assurance MRH (Multirisque Habitation), l'ancien propriétaire reste tenu vis-à-vis de l'assureur au paiement des primes échues. Cependant, il est libéré de cette obligation à partir du moment où il a informé l'assureur du transfert de propriété. Cette information doit être communiquée par déclaration auprès des conseillers de l'assureur, que ce soit en agence, par téléphone, par lettre ou par un support durable (e-mail, espace client sur maaf.fr, ou via l’application mobile MAAF et Moi) (Source 1 — MAAF — mrh).
+
+Il n'est pas précisé dans les extraits fournis ce qui se passe spécifiquement si l'assuré ne paie pas sa prime, en dehors de la responsabilité de l'ancien propriétaire. Cette information ne figure pas dans les documents indexés.",2095.0484329950996,708,185,5,0.5807244777679443,3,3,2,3,"La réponse du chatbot est partiellement fidèle aux sources, mentionnant correctement la responsabilité de l'ancien propriétaire vis-à-vis des primes échues. Cependant, elle ne traite pas directement de la conséquence pour l'assuré actuel en cas de non-paiement de la prime MRH, ce qui est le cœur de la question. La réponse est donc partiellement pertinente et incomplète, car elle ne couvre pas les étapes de mise en demeure, suspension et résiliation du contrat. En termes de précision assurantielle, la réponse est globalement correcte, mais manque de détails importants sur le processus standard en cas de non-paiement."
+La MRH couvre-t-elle le télétravail et le matériel professionnel à domicile ?,mrh,difficile,gpt-4o-mini,"Oui, la Multirisque Habitation (MRH) couvre le télétravail, mais avec certaines conditions. Selon l'extrait de contrat d'Harmonie Mutuelle, le contrat « Assurance Habitation Résidence : Local d’habitation assuré par le présent Confort » inclut les locaux utilisés pour le télétravail, à condition que cette activité soit exclusivement administrative et ne concerne pas la réception de clientèle ni le stockage de marchandises (Source 1 — Harmonie Mutuelle — mrh).
+
+Cependant, les extraits fournis ne précisent pas explicitement si le matériel professionnel à domicile est couvert. Par conséquent, cette information ne figure pas dans les documents indexés.",1967.928188998485,621,138,5,0.5082437992095947,5,5,4,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, car elle mentionne que la MRH couvre le télétravail sous certaines conditions, ce qui est conforme à la source 1. La pertinence est également élevée car la réponse traite directement de la question posée. Cependant, la complétude est légèrement inférieure car elle ne mentionne pas la possibilité de couverture du matériel professionnel, bien que cela ne soit pas explicitement couvert dans les sources. La précision assurantielle est parfaite, car les termes et concepts utilisés sont corrects."
+Quelles sont les garanties de base d'une assurance auto ?,auto,facile,gpt-4o-mini,"Les garanties de base d'une assurance auto incluent principalement la responsabilité civile, qui est obligatoire. Cette garantie protège le conducteur contre les conséquences des dommages matériels ou corporels causés à un tiers par son véhicule. En plus de cela, l'assurance peut inclure des garanties complémentaires qui couvrent les dommages matériels au véhicule assuré et les dommages corporels du conducteur, ainsi que des services d'assistance aux véhicules et aux personnes (Source 1 — MAIF — auto).
+
+Il est également précisé que les dommages corporels résultant de l'utilisation du véhicule assuré peuvent être indemnisés, avec des frais médicaux restés à charge plafonnés à 1 400 € (Source 2 — MAIF — auto). 
+
+En résumé, les garanties de base comprennent :
+1. La responsabilité civile.
+2. Les garanties complémentaires pour les dommages matériels au véhicule et les dommages corporels du conducteur.
+3. Des services d'assistance.
+
+Ces informations proviennent des extraits fournis par la MAIF.",2352.354534996266,809,203,5,0.627278459072113,4,4,3,4,"La réponse du chatbot est globalement fidèle aux sources, mentionnant correctement la responsabilité civile comme garantie de base obligatoire. Cependant, elle inclut des informations sur les garanties complémentaires qui ne sont pas explicitement décrites comme 'de base' dans les sources. La pertinence est bonne car la réponse aborde les garanties de base, mais elle pourrait être plus précise en distinguant clairement entre garanties de base et complémentaires. La complétude est moyenne car elle ne mentionne pas certaines garanties optionnelles importantes comme le vol, l'incendie, et le bris de glace, qui sont souvent considérées comme des extensions courantes. La précision assurantielle est correcte, mais pourrait être améliorée en clarifiant la distinction entre garanties de base et optionnelles."
+Comment fonctionne le bonus-malus en assurance auto ?,auto,facile,gpt-4o-mini,"Le système de bonus-malus en assurance auto fonctionne selon plusieurs principes clés, comme indiqué dans les extraits de contrat de la MACIF.
+
+1. **Évolution du coefficient** : Le coefficient bonus-malus évolue chaque année, après une période d'assurance de 12 mois, en fonction du nombre de sinistres responsables. La période prise en compte pour cette évaluation est celle des 12 mois précédant de 2 mois la date d'échéance. Pour la première période d'assurance, cette durée peut être comprise entre 9 et 12 mois (Source 2).
+
+2. **Réduction du coefficient** : Si l'assuré ne déclare aucun sinistre engageant sa responsabilité pendant une année, son coefficient est réduit de 5 % par rapport à celui de l'année précédente. Cette réduction est de 7 % si le véhicule est utilisé pour des déplacements professionnels réguliers (Source 1).
+
+3. **Majoration du coefficient** : En cas de sinistre responsable, le coefficient est majoré de 25 % par rapport à celui de l'année précédente. Si la responsabilité du conducteur est partiellement engagée, cette majoration est réduite de moitié (Source 3). Le coefficient maximal pouvant être atteint est de 3,5 (Source 3).
+
+4. **Bonus et malus** : Le coefficient de base est de 1. Un coefficient inférieur à 1 indique un bonus (par exemple, 0,50 représente 50 % de bonus), tandis qu'un coefficient supérieur à 1 indique un malus (par exemple, 1,25 représente 25 % de malus) (Source 4). De plus, le coefficient de réduction ne peut pas être inférieur à 0,50 (Source 5).
+
+5. **Interruption du contrat** : Si le contrat est interrompu ou suspendu pour une durée d'au moins 3 mois, le coefficient appliqué à l'échéance précédente reste acquis sans nouvelle réduction (Source 5).
+
+Ces éléments permettent de comprendre comment le coefficient bonus-malus est calculé et évolue en fonction des sinistres et de la conduite de l'assuré.",3605.444623994117,815,438,5,0.6854602575302124,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, reprenant les informations clés sur le fonctionnement du bonus-malus en assurance auto. Elle est pertinente car elle répond directement à la question posée en expliquant comment le coefficient évolue en fonction des sinistres et des périodes sans sinistre. La réponse est complète, couvrant tous les aspects mentionnés dans les sources, y compris les détails sur la réduction, la majoration, le bonus, le malus, et l'impact d'une interruption de contrat. Enfin, la terminologie et les concepts d'assurance sont utilisés avec précision, sans erreurs."
+Quelles sont les exclusions de garantie en assurance auto pour le vol ?,auto,moyen,gpt-4o-mini,"Les exclusions de garantie en assurance auto pour le vol, selon les extraits fournis, sont les suivantes :
+
+1. **Vol du véhicule avec clé à l'intérieur** : Le vol du véhicule est exclu si une clé permettant sa mise en route et sa circulation est laissée à l'intérieur, sur ou sous le véhicule. Cela s'applique sauf en cas de vol commis par effraction d’un garage privatif, clos et fermé à clé (Source 2 — MACIF — auto).
+
+2. **Exclusions générales** : Il est mentionné que des exclusions communes à toutes les garanties s'appliquent, mais les détails spécifiques de ces exclusions ne sont pas fournis dans les extraits. Il est conseillé de se référer aux pages 12 à 14 pour les exclusions générales (Source 4 — MAIF — auto).
+
+3. **Dommages lors d'une tentative de vol** : Les dommages subis par le véhicule lors d'une tentative de vol, ainsi que le vol des éléments extérieurs et intérieurs du véhicule, sont également soumis aux exclusions énumérées dans la partie 20 « Exclusions communes à toutes les garanties » (Source 1 — MACIF — auto).
+
+Ces informations soulignent l'importance de vérifier les conditions spécifiques de votre contrat d'assurance pour connaître l'ensemble des exclusions applicables.",2426.9015210011275,810,271,5,0.6950872659683227,5,5,4,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant les exclusions spécifiques telles que le vol avec une clé laissée à l'intérieur du véhicule et les exclusions générales. Elle est pertinente car elle répond directement à la question posée sur les exclusions de garantie pour le vol en assurance auto. Cependant, elle n'est pas complètement exhaustive car elle ne mentionne pas certaines exclusions courantes comme le vol par un membre de la famille ou le vol non déclaré aux autorités, qui sont mentionnées dans la réponse de référence. La terminologie et les concepts d'assurance sont correctement utilisés."
+Comment est indemnisé un véhicule en cas de perte totale ?,auto,moyen,gpt-4o-mini,"En cas de perte totale d'un véhicule, l'indemnisation dépend de plusieurs facteurs, notamment la situation du véhicule au moment de la perte et le type de contrat souscrit.
+
+1. **Définition de la perte totale** : Un véhicule est déclaré en perte totale lorsqu'il est économiquement non réparable (c'est-à-dire que le coût des réparations dépasse sa valeur vénale avant le sinistre) ou techniquement irréparable, ou encore s'il est volé et non retrouvé dans les 30 jours suivant la déclaration du vol (Source 1 — MACIF — auto).
+
+2. **Montant de l'indemnisation** : 
+   - Si le véhicule a moins de 6 mois, l'indemnisation est basée sur le prix d'acquisition du véhicule. 
+   - Au-delà de 6 mois, la valeur de remplacement est appliquée, avec un minimum de 1000 €, qui peut être porté à 1600 € si le contrat a plus de 5 ans (Source 3 — MACIF — auto).
+   - Pour les véhicules faisant l'objet d'un contrat de Location avec Option d'Achat (LOA) ou de Location Longue Durée (LLD), l'indemnisation est versée en priorité à la société de location, sur la base de sa créance, et tout solde disponible est versé à l'assuré (Source 4 — MACIF — auto).
+
+3. **Exclusions** : En cas de perte totale résultant d'un événement non garanti, l'indemnisation ne sera pas effectuée (Source 5 — MACIF — auto).
+
+En résumé, l'indemnisation d'un véhicule en cas de perte totale varie selon l'âge du véhicule et le type de contrat, avec des dispositions spécifiques pour les contrats de LOA ou LLD.",3216.350455004431,824,373,5,0.6897139549255371,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, reprenant les informations sur la définition de la perte totale, les modalités d'indemnisation selon l'âge du véhicule et le type de contrat, ainsi que les exclusions. Elle est pertinente car elle répond directement à la question posée sur l'indemnisation en cas de perte totale. La réponse est complète, couvrant tous les aspects mentionnés dans les sources, y compris les cas particuliers pour les contrats de LOA ou LLD. Enfin, la terminologie et les concepts d'assurance sont utilisés correctement, sans erreurs."
+Que couvre la garantie dommages tous accidents en auto ?,auto,facile,gpt-4o-mini,"La garantie ""dommages par accident et actes de vandalisme"" couvre les dommages matériels directs subis par le véhicule, à condition que cette garantie soit mentionnée dans les conditions particulières du contrat. Elle est applicable dans les pays spécifiés dans la partie 21 « Territorialité des garanties » et dans les limites définies dans la partie 19 « Tableau des montants maximums garantis » (Source 3 — MACIF — auto).
+
+Cependant, il est important de noter que certaines exclusions s'appliquent. Par exemple, les dommages causés par un attentat, un acte de terrorisme, une émeute ou un mouvement populaire peuvent être garantis par une autre partie du contrat (Source 5 — MACIF — auto). De plus, les exclusions générales mentionnées dans la partie 20 « Exclusions et communes à toutes les garanties » s'appliquent également (Source 1 — MACIF — auto).
+
+En résumé, la garantie couvre les dommages matériels directs au véhicule, sous réserve des conditions et limites précisées dans le contrat, tout en tenant compte des exclusions applicables.",2539.840337005444,747,223,5,0.7026626467704773,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources fournies, mais elle ne mentionne pas explicitement que la garantie 'dommages tous accidents' couvre les dégâts matériels au véhicule assuré quelle que soit la responsabilité, ce qui est un point clé de la question. La réponse est partiellement pertinente car elle se concentre sur les exclusions et les conditions, mais ne répond pas directement à la question posée. Elle couvre les points principaux mais manque de détails sur la couverture en cas de responsabilité. La terminologie est globalement correcte, mais la réponse pourrait être plus précise en termes de concepts d'assurance, notamment en clarifiant que la garantie couvre les dommages indépendamment de la responsabilité."
+Comment fonctionne le constat amiable en cas d'accident auto ?,auto,facile,gpt-4o-mini,"Le constat amiable est un document essentiel en cas d'accident automobile, permettant de déterminer la responsabilité de chacun des conducteurs impliqués. Voici les étapes et conseils à suivre pour bien rédiger un constat amiable, selon les extraits fournis.
+
+1. **Rédaction du constat** : Il est crucial d'être très précis dans la rédaction du constat. Vous devez remplir le recto signé par les deux conducteurs, car c'est ce document qui a valeur de preuve. Il est également recommandé de faire un croquis fidèle de l'accident, en indiquant la position des véhicules, les bandes directionnelles, les panneaux, et en notant les circonstances exactes de l'accident (Source 1 — MACIF — auto).
+
+2. **Coordonnées et témoignages** : Assurez-vous d'indiquer les coordonnées de l'autre conducteur, de son assureur, ainsi que des témoins éventuels. Il est important de cocher les cases correspondantes aux dommages consécutifs à l'accident (Source 4 — MACIF — auto).
+
+3. **Accord avant réparation** : Avant d'engager toute réparation ou remplacement des éléments endommagés, vous devez attendre l'accord de votre assureur. Cela permet à l'assureur de constater la réalité, les causes et l'étendue du sinistre (Source 2 — MACIF — auto).
+
+4. **Difficultés et désaccords** : En cas de désaccord entre l'assuré et l'assureur sur les mesures à prendre, il est possible d'engager une procédure contentieuse à ses frais. Si l'assuré obtient une solution plus favorable que celle proposée initialement, cela peut être pris en compte (Source 3 — MAAF — mrh).
+
+En résumé, le constat amiable doit être rempli avec soin, en respectant les consignes de votre assureur, et en attendant son accord avant de procéder à des réparations.",3543.396733002737,811,398,5,0.6465749382972718,4,5,4,5,"La réponse du chatbot est globalement fidèle aux sources fournies, bien qu'il y ait une légère imprécision concernant la mention de MAAF au lieu de MACIF pour la source 3. La réponse est pertinente et répond directement à la question posée sur le fonctionnement du constat amiable. Elle couvre les principaux aspects du processus, mais omet de mentionner l'envoi du constat à l'assureur sous 5 jours, ce qui affecte légèrement la complétude. Les termes et concepts d'assurance sont utilisés correctement, démontrant une bonne maîtrise de la terminologie assurantielle."
+La garantie auto couvre-t-elle la conduite à l'étranger ?,auto,moyen,gpt-4o-mini,"Oui, la garantie auto couvre la conduite à l'étranger, mais cela dépend des pays spécifiés dans le contrat d'assurance.
+
+Selon la MACIF, la mise à disposition d'un véhicule de prêt en cas d'événement survenu à l'étranger (accident, vol ou panne) est possible dans les pays où s'appliquent les garanties d'assurance couvrant le véhicule (Source 1 — MACIF — auto). De plus, les garanties d'assistance au véhicule et aux personnes transportées sont également accordées dans les pays mentionnés dans la partie 21 « Territorialité des garanties » (Source 5 — MACIF — auto).
+
+La MAIF précise que les garanties d'assistance au véhicule sont valables dans les pays où s'appliquent les garanties du contrat, ainsi que dans tous les pays d'Europe (avec des exceptions pour certains pays comme la Russie) et dans des pays spécifiques tels que l'Algérie, le Maroc, la Tunisie, et d'autres (Source 2 — MAIF — auto). 
+
+Il est donc important de consulter les sections spécifiques de votre contrat pour connaître les pays couverts.",2192.8992009998183,797,231,5,0.6252500295639039,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources, mais elle mentionne des informations qui ne sont pas explicitement présentes dans les sources, comme la mention de la MAIF, qui n'est pas dans les sources fournies. La pertinence est partielle car la réponse ne précise pas clairement que la responsabilité civile est généralement couverte dans l'EEE, ce qui est une information clé. La complétude est moyenne car la réponse ne couvre pas tous les aspects, notamment la distinction entre la responsabilité civile et les garanties optionnelles. Enfin, la précision assurantielle est correcte mais pourrait être améliorée en précisant mieux les termes comme 'carte verte' et en évitant de mélanger des informations non fournies dans les sources."
+Quelles sont les conditions de la garantie assistance auto en cas de panne ?,auto,moyen,gpt-4o-mini,"Les conditions de la garantie assistance auto en cas de panne varient selon les assureurs et les formules choisies.
+
+1. **MAIF** : La MAIF propose une garantie d'assistance en cas de panne qui est complémentaire aux prestations d'assistance dues par le constructeur automobile, si la panne est couverte par une garantie légale. Pour bénéficier de cette assistance, il est nécessaire de contacter MAIF Assistance au numéro vert 0 800 875 875 en France métropolitaine ou au +33 5 49 77 47 78 depuis l'étranger, 24 heures sur 24. De plus, la MAIF offre une assistance panne 0 km, qui permet d'être dépanné partout, même à domicile, et inclut également l'assistance domestique et des informations juridiques (Source 1 et Source 2).
+
+2. **MACIF** : La MACIF propose également une garantie d'assistance en cas de panne sans franchise kilométrique, accessible en souscrivant à la garantie « Assistance panne 0 km », qui est automatiquement incluse dans la formule Confort. Cependant, il est important de noter que les frais de réparation du véhicule, y compris les pièces et la main d'œuvre, ainsi que le carburant, restent à la charge de l'assuré (Source 3).
+
+3. **Limitation** : Pour la MACIF, il est précisé que la garantie d'assistance est limitée à 2500 € et à une seule prise en charge par année d'assurance (Source 5).
+
+En résumé, les conditions de la garantie assistance auto en cas de panne incluent des services d'assistance variés selon l'assureur, avec des spécificités concernant la prise en charge des frais et des limitations annuelles.",3440.6046320000314,679,368,5,0.6942062735557556,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant les détails spécifiques des garanties d'assistance auto de la MAIF et de la MACIF, y compris les numéros de contact, les conditions de la garantie 'Assistance panne 0 km', et les limitations de la MACIF. Elle est pertinente car elle répond directement à la question posée en détaillant les conditions de la garantie assistance auto en cas de panne. La réponse est complète, couvrant tous les aspects mentionnés dans les sources, et utilise correctement la terminologie et les concepts d'assurance."
+Le prêt de volant est-il couvert par l'assurance auto ?,auto,moyen,gpt-4o-mini,"Le prêt de volant n'est pas couvert de manière standard par l'assurance auto. Selon l'extrait de contrat de la MACIF, lorsque le véhicule est prêté à un conducteur non désigné au contrat, titulaire du permis de conduire depuis moins de 2 ans et responsable de l'accident, une franchise spécifique s'applique sur la totalité des indemnités responsabilité civile et dommages par accident. Cela signifie que des conditions particulières s'appliquent, et que des frais supplémentaires peuvent être engagés en cas d'accident.
+
+Source : MACIF — auto.",2517.762482006219,727,113,5,0.5814751744270324,5,5,3,4,"La réponse du chatbot est fidèle aux sources fournies, mentionnant correctement la franchise spécifique applicable lorsque le véhicule est prêté à un conducteur non désigné au contrat. Elle est pertinente car elle répond directement à la question posée. Cependant, elle n'est pas complète car elle ne mentionne pas que la responsabilité civile couvre tout conducteur autorisé, ce qui est une information importante pour la question posée. La précision assurantielle est globalement correcte, mais elle pourrait être améliorée en précisant que la responsabilité civile s'applique généralement à tout conducteur autorisé, avec des conditions spécifiques pour les conducteurs non désignés."
+Comment résilier son assurance auto ?,auto,facile,gpt-4o-mini,"Pour résilier votre assurance auto, les modalités varient selon l'assureur. Voici les informations pertinentes extraites des contrats :
+
+1. **MAIF** : Vous pouvez résilier votre contrat d'assurance auto à tout moment après un délai d'un an à compter de la première souscription. De plus, vous pouvez également résilier chaque année au 31 décembre, moyennant un préavis de deux mois. En cas de changement de domicile, de situation ou de régime matrimonial, de profession ou de cessation définitive d’activité professionnelle, vous pouvez également résilier, à condition que ces événements entraînent une réelle modification des risques assurés (Source : MAIF — auto).
+
+2. **MACIF** : Si vous cédez votre véhicule, le contrat d'assurance est suspendu automatiquement à partir du lendemain de la cession à 0 heure. Il peut être résilié moyennant un préavis de 10 jours (Source : MACIF — auto).
+
+Ces deux sources fournissent des informations claires sur les conditions de résiliation de l'assurance auto. Si vous êtes assuré chez un autre assureur, cette information ne figure pas dans les documents indexés.",2178.8015860001906,785,237,5,0.6450937867164612,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources, mais elle mentionne des assureurs spécifiques (MAIF, MACIF) qui ne sont pas présents dans les sources fournies, ce qui constitue une hallucination. La réponse est partiellement pertinente car elle aborde certains aspects de la résiliation, mais elle ne couvre pas tous les cas mentionnés dans les sources, comme la résiliation par le nouvel assureur pour maintenir la continuité de l'assurance. La complétude est moyenne car elle ne mentionne pas tous les motifs de résiliation possibles, tels que la liquidation judiciaire ou le retrait d'agrément. Enfin, la précision assurantielle est correcte dans l'ensemble, mais l'absence de mention de la loi Hamon et d'autres détails importants réduit la note."
+Que se passe-t-il en cas d'accident avec un conducteur non assuré ?,auto,difficile,gpt-4o-mini,"En cas d'accident avec un conducteur non assuré, la MAAF stipule que si le responsable des dommages n'est pas assuré ou si son assureur ne lui accorde pas sa garantie, l'assureur renonce à exercer un recours à son encontre. Dans ce cadre, l'assureur peut, avec l'accord de l'assuré, s'associer à sa défense sur le plan pénal (Source 1 — MAAF — mrh).
+
+De plus, la MAAF précise que, à la suite d'un accident causé par un tiers, elle a le droit de réclamer à l'amiable ou devant toute juridiction la réparation des dommages matériels et corporels causés à l'assuré dans le cadre de sa vie privée, mais aucune reconnaissance de responsabilité ou transaction ne peut être faite sans son accord (Source 2 — MAAF — mrh).
+
+Ainsi, si le conducteur responsable n'est pas assuré, l'assuré peut se retrouver dans une situation où il doit gérer les conséquences de l'accident sans recours direct contre le responsable, mais avec la possibilité d'être assisté par son assureur dans certaines démarches.",2343.89182599989,880,231,5,0.6243280887603759,3,3,2,2,"La réponse du chatbot est partiellement fidèle aux sources fournies, mais elle omet des informations cruciales concernant le rôle du FGAO, qui est essentiel dans le contexte d'un accident avec un conducteur non assuré. La pertinence est moyenne car la réponse ne traite pas directement de la procédure standard en cas d'accident avec un conducteur non assuré, notamment l'implication du FGAO. La complétude est faible car elle ne couvre pas tous les aspects importants, notamment le dépôt de plainte et la déclaration au FGAO. Enfin, la précision assurantielle est faible car elle ne mentionne pas le FGAO, un élément clé dans ce contexte."
+La garantie bris de glace auto inclut-elle le toit panoramique ?,auto,difficile,gpt-4o-mini,"La garantie bris de glace auto ne couvre pas le remplacement ou la réparation des pavillons panoramiques, qu'ils soient ouvrants ou fixes. Cette exclusion est clairement mentionnée dans les extraits fournis.
+
+Pour être précis, l'extrait de la MACIF stipule : ""Ce qui est exclu : - Les pavillons panoramiques ouvrants ou fixes"" (Source 1 — MACIF — auto).
+
+Ainsi, si votre contrat inclut la garantie bris de glace, le toit panoramique ne sera pas couvert en cas de dommage.",1561.261419999937,869,111,5,0.6192660570144654,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, qui indiquent clairement que les pavillons panoramiques, qu'ils soient ouvrants ou fixes, sont exclus de la garantie bris de glace. La réponse est pertinente car elle répond directement à la question posée concernant l'inclusion du toit panoramique dans la garantie bris de glace. Elle est complète car elle couvre tous les aspects de la question en se basant sur les informations disponibles. Enfin, la précision assurantielle est parfaite, car les termes et concepts utilisés sont corrects et conformes aux sources."
+Comment fonctionne l'indemnisation auto en cas de sinistre responsable ?,auto,moyen,gpt-4o-mini,"En cas de sinistre responsable, l'indemnisation auto fonctionne de la manière suivante :
+
+1. **Responsabilité et prise en charge des dommages** : Si l'assuré, par exemple Mme Dubois, est entièrement responsable du sinistre, la MACIF prendra en charge les dommages subis par l'autre véhicule impliqué dans l'accident (source : MACIF — auto).
+
+2. **Réparation du véhicule** : Le véhicule de l'assuré sera réparé dans un garage agréé, suivant les instructions de l'expert. Dans ce cas, l'assuré n'aura pas à avancer de frais pour la réparation, car la MACIF règlera directement la facture du garage, à l'exception de la franchise qui restera à la charge de l'assuré (source : MACIF — auto).
+
+3. **Calcul de l'indemnité** : L'indemnité est calculée en fonction de l'âge du véhicule. Par exemple, si le véhicule a plus de 6 mois et jusqu'à 3 ans, l'indemnité sera égale à la différence entre le prix d'acquisition du véhicule et sa valeur de remplacement. Pour un véhicule de plus de 3 ans et jusqu'à 8 ans, l'indemnité sera de 30 % de la valeur de remplacement, et pour un véhicule de plus de 8 ans, elle sera de 40 % de la valeur de remplacement (source : MACIF — auto).
+
+Ces éléments montrent que l'indemnisation en cas de sinistre responsable est structurée autour de la prise en charge des dommages par l'assureur et du calcul de l'indemnité en fonction de l'âge et de la valeur du véhicule.",2949.7733149983105,865,344,5,0.628447437286377,3,3,3,3,"La réponse du chatbot est partiellement fidèle aux sources fournies, mais elle manque de précision sur certains aspects clés de l'indemnisation en cas de sinistre responsable. Elle mentionne correctement la prise en charge des dommages par l'assureur et le calcul de l'indemnité en fonction de l'âge du véhicule, mais elle omet des détails importants comme l'impact sur le coefficient bonus-malus et la spécificité de la garantie dommages tous accidents. De plus, la réponse ne précise pas que la franchise s'applique uniquement si l'assuré est responsable. Les concepts d'assurance sont globalement corrects, mais la réponse pourrait être plus précise et exhaustive."
+L'assurance auto couvre-t-elle les dommages sur un parking privé ?,auto,moyen,gpt-4o-mini,"Oui, l'assurance auto couvre les dommages sur un parking privé, notamment dans le cas où le sinistre est survenu à un véhicule en stationnement par le fait d’un tiers non identifié, et où la responsabilité de l’assuré n’est engagée à aucun titre. Dans ce cas, cela n’entraîne pas l’application de la majoration prévue par l'article 5 et ne fait pas obstacle à la réduction visée à l'article 4 (Source : MAIF — auto).
+
+Il est également précisé que les dommages subis par le véhicule loué sont garantis par le contrat d’assurance que vous avez souscrit par l’intermédiaire du loueur professionnel, ce qui peut également inclure des situations sur un parking privé (Source : MACIF — auto).
+
+En résumé, les dommages sur un parking privé peuvent être couverts par l'assurance auto, sous certaines conditions, notamment en ce qui concerne la responsabilité de l'assuré.",1970.8163129980676,707,192,5,0.5911404609680175,3,5,3,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle présente quelques imprécisions. Par exemple, elle mentionne que les dommages sur un parking privé sont couverts si le sinistre est causé par un tiers non identifié, ce qui est correct, mais elle ne précise pas que cela dépend des garanties souscrites, comme la garantie 'dommages tous accidents'. La réponse est pertinente car elle répond directement à la question posée. Cependant, elle n'est pas exhaustive car elle ne couvre pas tous les aspects, comme l'utilisation du constat amiable. La terminologie et les concepts d'assurance sont globalement corrects, mais il manque des précisions sur les conditions spécifiques des garanties."
+Quelle est la différence entre tiers et tous risques en auto ?,auto,facile,gpt-4o-mini,"La différence entre les assurances ""tiers"" et ""tous risques"" en automobile peut être résumée comme suit :
+
+1. **Assurance Tiers** : Cette formule couvre principalement la responsabilité civile, c'est-à-dire les dommages causés aux tiers en cas d'accident. Elle ne prend pas en charge les dommages subis par le véhicule de l'assuré, sauf si ceux-ci sont causés par un tiers. Les garanties incluent des dommages causés aux tiers, mais pas les dommages subis par le véhicule de l'assuré (Source 3 — MACIF — auto).
+
+2. **Assurance Tous Risques** : Cette formule offre une couverture plus étendue, incluant non seulement la responsabilité civile, mais aussi les dommages subis par le véhicule de l'assuré, qu'ils soient causés par un accident, un vol, un incendie, ou d'autres événements comme des actes de vandalisme ou des catastrophes naturelles. Par exemple, la formule ""Initiale ou Essentiel"" mentionnée dans la source 1 couvre les dommages contre tous les risques, ainsi que des indemnités spécifiques en cas d'accident ou de vol.
+
+En résumé, l'assurance ""tiers"" se limite à la couverture des dommages causés à autrui, tandis que l'assurance ""tous risques"" protège également le véhicule de l'assuré contre divers types de sinistres. 
+
+Sources : 
+- Source 1 — MAIF — auto
+- Source 3 — MACIF — auto",3569.0451769987703,810,304,5,0.5452352881431579,3,5,4,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle inclut des détails qui ne sont pas explicitement mentionnés dans les extraits fournis, comme la mention de la formule 'Initiale ou Essentiel'. La pertinence est élevée car la réponse répond directement à la question posée. La complétude est bonne, couvrant les principaux aspects de la différence entre les deux types d'assurance, bien que des détails supplémentaires sur les garanties spécifiques auraient pu être inclus. La précision assurantielle est correcte, mais l'explication pourrait être simplifiée pour éviter toute confusion sur les termes utilisés."
+Quels sont les délais de remboursement en complémentaire santé ?,sante,facile,gpt-4o-mini,"Les délais de remboursement en complémentaire santé ne sont pas spécifiquement mentionnés dans les extraits fournis. Cependant, il est indiqué que pour obtenir vos remboursements, vous devez adresser les factures acquittées et détaillées au nom de l’assuré le plus tôt possible, même si vous bénéficiez de la télétransmission (Source 2 — AXA — santé).
+
+De plus, le remboursement est établi sur la base des remboursements de la Sécurité sociale française, ce qui implique que le traitement de votre demande de remboursement peut dépendre de la rapidité avec laquelle la Sécurité sociale traite son décompte (Source 4 — AXA — santé).
+
+En résumé, bien que les délais précis ne soient pas spécifiés, il est conseillé d'envoyer les factures rapidement pour faciliter le processus de remboursement. Cette information ne figure pas dans les documents indexés.",2418.2750819963985,759,179,5,0.6032418489456177,5,3,3,5,"La réponse du chatbot est fidèle aux sources fournies, car elle ne prétend pas avoir des informations sur les délais de remboursement qui ne sont pas présentes dans les sources. Cependant, elle n'est que partiellement pertinente et complète, car elle ne répond pas directement à la question des délais de remboursement, mais explique plutôt le processus de soumission des factures et la dépendance au décompte de la Sécurité sociale. La précision assurantielle est correcte, car elle utilise correctement les termes et concepts d'assurance."
+Comment fonctionne le tiers payant en complémentaire santé ?,sante,facile,gpt-4o-mini,Cette information ne figure pas dans les documents indexés. Les extraits fournis ne contiennent pas de détails sur le fonctionnement du tiers payant en complémentaire santé.,3303.442363998329,710,34,5,0.5610835075378418,5,5,5,5,"La réponse du chatbot est fidèle aux sources fournies, car aucune information sur le tiers payant n'est présente dans les extraits. Elle est pertinente car elle indique clairement que l'information demandée n'est pas disponible dans les documents fournis. La réponse est complète dans le contexte des sources disponibles, et elle utilise correctement les concepts d'assurance en ne spéculant pas sur des informations non fournies."
+Que couvre une complémentaire santé pour les soins dentaires ?,sante,moyen,gpt-4o-mini,"Une complémentaire santé, comme celle proposée par AXA, couvre plusieurs aspects des soins dentaires, sous certaines conditions.
+
+1. **Consultations et soins dentaires** : La garantie est acquise si la mention « Consultation et soins dentaires » figure dans vos Conditions personnelles. Cela inclut la prise en charge des frais de consultation, de prévention et de soins dentaires (Source 2 — AXA — santé).
+
+2. **Détartrage** : Un détartrage annuel complet, effectué en deux séances maximum, est également pris en charge dans le cadre de la garantie Dentaire (Source 1 — AXA — santé).
+
+3. **Prothèses et implants** : La prise en charge des frais liés à la pose de prothèses, d'implants, de bridges ou d'appareils amovibles dentaires est possible, à condition que la mention correspondante soit incluse dans vos Conditions personnelles (Source 2 — AXA — santé). Il est important de noter que l'implantologie n'est pas remboursée par l'assurance maladie obligatoire, mais peut être couverte par certaines complémentaires santé, sous réserve de la remise d'un devis par le chirurgien-dentiste (Source 5 — AXA — santé).
+
+4. **Soins à l'étranger** : Les soins dentaires à l'étranger sont pris en charge uniquement s'ils sont également couverts par la Sécurité sociale française, notamment lors d'une hospitalisation d'urgence dans l'Espace Économique Européen ou en Suisse (Source 1 — AXA — santé).
+
+En résumé, une complémentaire santé peut couvrir divers soins dentaires, mais il est essentiel de vérifier les mentions spécifiques dans vos Conditions personnelles pour connaître l'étendue de la couverture.",3307.8581340014352,766,362,5,0.5474939942359924,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant les consultations, soins dentaires, détartrage, prothèses, implants, et soins à l'étranger, conformément aux informations des sources. Elle est pertinente car elle répond directement à la question posée sur la couverture des soins dentaires par une complémentaire santé. La réponse est complète, couvrant tous les aspects mentionnés dans les sources, y compris les conditions spécifiques pour chaque type de soin. Enfin, la précision assurantielle est excellente, avec une utilisation correcte des termes et concepts d'assurance, comme la mention des conditions personnelles et la distinction entre ce qui est couvert par la Sécurité sociale et la complémentaire santé."
+Comment fonctionne le contrat responsable en complémentaire santé ?,sante,moyen,gpt-4o-mini,"Cette information ne figure pas dans les documents indexés. Les extraits fournis ne contiennent pas de détails spécifiques sur le fonctionnement d'un contrat responsable en complémentaire santé. Ils se concentrent principalement sur les garanties, le remboursement des dépenses de santé, et la terminologie associée à l'assurance santé.",1233.497131994227,829,62,5,0.5828783392906189,5,3,2,3,"La réponse du chatbot est fidèle aux sources fournies, car elle indique correctement que les documents ne contiennent pas d'informations spécifiques sur le contrat responsable. Cependant, elle n'est que partiellement pertinente car elle ne répond pas directement à la question posée. La complétude est faible car elle ne couvre pas les aspects du contrat responsable qui auraient pu être mentionnés même sans les sources. La précision assurantielle est globalement correcte, mais la réponse manque de détails sur le contrat responsable."
+Quels sont les délais de carence en mutuelle santé ?,sante,moyen,gpt-4o-mini,"Les délais de carence en mutuelle santé ne sont pas spécifiquement mentionnés dans les extraits fournis. Cependant, il est indiqué dans le contrat de la MAAF que le délai de carence est de 2 mois pour certains cas, sans préciser les détails exacts de ce qui est concerné par ce délai (Source 2 — MAAF — mrh).
+
+Cette information ne figure pas dans les documents indexés.",1901.6720689978683,828,87,5,0.5834938049316406,3,3,2,3,"La réponse du chatbot mentionne un délai de carence de 2 mois, ce qui est partiellement fidèle à la source, mais ne précise pas que cela concerne des litiges et non des garanties de mutuelle santé. La réponse est partiellement pertinente car elle aborde le concept de délai de carence, mais ne répond pas directement à la question sur les délais de carence en mutuelle santé. La complétude est faible car elle ne couvre pas les différents délais de carence typiques pour les garanties santé comme le dentaire ou l'optique. La précision assurantielle est globalement correcte, mais manque de détails spécifiques aux mutuelles santé."
+"La mutuelle couvre-t-elle la médecine douce (ostéopathie, acupuncture) ?",sante,moyen,gpt-4o-mini,"Oui, la mutuelle couvre la médecine douce, y compris l'ostéopathie et l'acupuncture, sous certaines conditions.
+
+Selon les extraits fournis, AXA prend en charge les prestations des ostéopathes, des chiropracteurs, des acupuncteurs et des pédicures-podologues, à condition que cela soit mentionné dans vos Conditions personnelles (Source 2 — AXA — santé). De plus, il est précisé que les consultations de médecine douce sont remboursées si elles sont mentionnées dans vos Conditions personnelles, même si elles ne sont pas remboursées par votre régime obligatoire (Source 5 — AXA — santé).
+
+Il est donc important de vérifier vos Conditions personnelles pour confirmer la couverture spécifique de ces prestations.",1713.4928009982104,697,154,5,0.543810224533081,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant que la couverture de la médecine douce dépend des Conditions personnelles, ce qui est conforme aux informations des sources. Elle est pertinente car elle répond directement à la question posée sur la couverture de la médecine douce. La réponse est complète, couvrant les aspects de la couverture pour l'ostéopathie et l'acupuncture, et précisant la nécessité de vérifier les Conditions personnelles. Enfin, la terminologie et les concepts d'assurance sont utilisés correctement, sans erreurs."
+Comment résilier une mutuelle santé ?,sante,facile,gpt-4o-mini,"Cette information ne figure pas dans les documents indexés. Les extraits fournis concernent principalement des contrats d'assurance auto et d'assurance multirisque habitation (MRH), mais ne mentionnent pas les modalités de résiliation d'une mutuelle santé.",1100.3971519967308,806,51,5,0.5902755856513977,1,1,1,1,"La réponse du chatbot est incorrecte car elle affirme que les documents fournis ne concernent pas la résiliation d'une mutuelle santé, alors que les sources contiennent des informations pertinentes sur la résiliation de contrats d'assurance, y compris des mutuelles santé. La réponse est hors sujet et ne couvre aucun aspect de la question posée. De plus, elle montre une mauvaise compréhension des concepts d'assurance, car elle ne reconnaît pas les informations pertinentes sur la résiliation des contrats d'assurance santé."
+"Que signifie 100%, 200%, 300% de la base de remboursement SS ?",sante,facile,gpt-4o-mini,"Les mentions de 100%, 200% ou 300% de la base de remboursement de la Sécurité sociale (SS) se réfèrent à la manière dont les remboursements des frais de santé sont calculés par l'assureur. 
+
+1. **Remboursement à 100%** : Cela signifie que l'assureur rembourse les frais de santé jusqu'à hauteur de 100% de la base de remboursement de la Sécurité sociale. Par exemple, si un acte médical est remboursé à 100% par la SS, l'assureur couvrira la totalité de ce montant, sous réserve de respecter les conditions de présentation des factures.
+
+2. **Remboursement à 200%** : Dans ce cas, l'assureur rembourse jusqu'à 200% de la base de remboursement de la SS. Cela signifie que si la base de remboursement pour un acte est de 100 euros, l'assuré pourrait recevoir jusqu'à 200 euros de remboursement de l'assureur, en fonction des garanties choisies et des frais réellement engagés.
+
+3. **Remboursement à 300%** : De manière similaire, un remboursement à 300% signifie que l'assureur peut couvrir jusqu'à 300% de la base de remboursement de la SS. Cela permet une couverture plus large pour des soins potentiellement plus coûteux.
+
+Il est important de noter que les remboursements sont déterminés acte par acte, en fonction des garanties choisies, et doivent tenir compte des remboursements de la Sécurité sociale, des franchises, et d'autres régimes complémentaires (Source 2 — AXA — santé). 
+
+Enfin, il est précisé que la totalité des remboursements ne peut dépasser les frais réellement engagés (Source 2 — AXA — santé). 
+
+Ces informations sont basées sur les extraits fournis et ne doivent pas être interprétées comme des conseils médicaux ou financiers.",3316.9127949950052,730,394,5,0.49007946252822876,3,5,4,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle manque de précision sur certains points, notamment sur le fait que le remboursement à 100% couvre le tarif conventionnel et que les remboursements à 200% ou 300% couvrent les dépassements d'honoraires. La réponse est pertinente et répond directement à la question posée. Elle est assez complète, mais pourrait être améliorée en expliquant plus clairement la notion de tarif conventionnel et de dépassements d'honoraires. Les concepts d'assurance sont bien expliqués, mais il y a une légère imprécision sur la terminologie exacte utilisée dans le domaine de l'assurance santé."
+La complémentaire santé est-elle obligatoire en entreprise ?,sante,facile,gpt-4o-mini,"La complémentaire santé n'est pas nécessairement obligatoire en entreprise pour tous les assurés. Selon les extraits fournis, le contrat d'assurance complémentaire santé peut être soit individuel, soit de groupe à adhésion facultative (Source 2 — AXA — santé). Cela signifie que l'adhésion à une complémentaire santé de groupe n'est pas imposée à tous les employés, mais peut être proposée comme une option.
+
+Cependant, il est important de noter que pour certaines catégories de travailleurs, comme ceux relevant du régime obligatoire des travailleurs non salariés non agricoles, des dispositions spécifiques peuvent s'appliquer, notamment en vertu de la loi Madelin qui permet la déduction fiscale des cotisations (Source 3 — AXA — santé). 
+
+En résumé, la complémentaire santé peut être proposée en entreprise, mais son caractère obligatoire dépend des conditions spécifiques de chaque contrat et des statuts professionnels des assurés. Cette information ne figure pas dans les documents indexés.",2092.2568590031005,829,194,5,0.5110814571380615,1,3,1,2,"La réponse du chatbot n'est pas fidèle aux sources fournies, car elle ne mentionne pas l'obligation légale pour les employeurs du secteur privé de proposer une complémentaire santé collective depuis le 1er janvier 2016, ce qui est une information cruciale et absente des sources. La pertinence est partielle car la réponse aborde le sujet de la complémentaire santé en entreprise, mais elle ne répond pas directement à la question posée. La complétude est faible car elle ne couvre pas l'aspect obligatoire de la complémentaire santé en entreprise. La précision assurantielle est médiocre car elle ne mentionne pas correctement les obligations légales actuelles en matière de complémentaire santé collective."
+Comment fonctionne la portabilité de la mutuelle d'entreprise ?,sante,moyen,gpt-4o-mini,Cette information ne figure pas dans les documents indexés. Je ne peux donc pas fournir de détails sur le fonctionnement de la portabilité de la mutuelle d'entreprise.,1101.2542639946332,836,33,5,0.4757856845855713,5,5,1,5,"La réponse du chatbot est fidèle aux sources fournies, car il indique correctement que l'information n'est pas présente dans les documents. Elle est pertinente car elle répond directement à la question posée en fonction des sources disponibles. Cependant, la réponse est très incomplète car elle ne fournit aucune information sur la portabilité de la mutuelle d'entreprise, contrairement à la réponse de référence. La précision assurantielle est correcte car le chatbot ne fait aucune erreur conceptuelle."
+Peut-on cumuler deux complémentaires santé ?,sante,difficile,gpt-4o-mini,Cette information ne figure pas dans les documents indexés. Les extraits fournis ne mentionnent pas la possibilité de cumuler deux complémentaires santé.,1221.7703019996407,804,29,5,0.5443493247032165,5,5,3,5,"La réponse du chatbot est fidèle aux sources fournies, car elle indique que l'information demandée n'est pas présente dans les documents. Elle est pertinente car elle répond directement à la question posée en se basant sur les sources disponibles. Cependant, elle n'est pas complète car elle ne fournit pas d'informations supplémentaires qui pourraient être utiles, comme le fait que le cumul est possible mais limité par les frais réels engagés. La précision assurantielle est correcte car elle ne contient pas d'erreurs conceptuelles."
+Quelle est la différence entre assurance et mutuelle santé ?,sante,facile,gpt-4o-mini,"Les extraits fournis ne contiennent pas d'informations spécifiques sur la différence entre une assurance santé et une mutuelle santé. 
+
+Cependant, il est possible de noter que la MAIF, en tant que mutuelle, se présente comme une organisation où les sociétaires sont à la fois assurés et assureurs, participant ainsi à la vie de la mutuelle et à sa gouvernance (Source 2 — MAIF — auto). En revanche, l'extrait d'AXA mentionne un contrat d'assurance complémentaire santé qui vise à garantir le remboursement des dépenses de santé (Source 3 — AXA — santé).
+
+Cette information ne figure pas dans les documents indexés.",2825.0585549976677,857,137,5,0.46340755224227903,3,3,2,3,"La réponse du chatbot est partiellement fidèle aux sources, mentionnant correctement que la MAIF est une mutuelle où les sociétaires participent à la gouvernance. Cependant, elle n'explique pas clairement la différence entre une assurance santé et une mutuelle santé, ce qui la rend partiellement pertinente et incomplète. Les concepts d'assurance sont globalement corrects, mais la réponse manque de précision sur les distinctions réglementaires entre les deux types d'organismes, ce qui affecte la précision assurantielle."
+Quelles sont les différences entre assurance MRH et assurance auto en termes de franchise ?,transversal,moyen,gpt-4o-mini,"Cette information ne figure pas dans les documents indexés. Les extraits fournis concernent exclusivement des contrats d'assurance auto, spécifiquement ceux de la MACIF et de la MAIF, et ne contiennent pas d'informations sur l'assurance multirisque habitation (MRH) ou sur les différences entre les deux types d'assurance en termes de franchise.",1487.3798070038902,698,71,5,0.5902413249015808,5,3,2,4,"La réponse du chatbot est fidèle aux sources fournies, car elle indique correctement que les documents ne contiennent pas d'informations sur l'assurance MRH. Cependant, elle n'est que partiellement pertinente car elle ne répond pas directement à la question posée sur les différences entre les franchises des deux types d'assurance. La complétude est faible car elle ne couvre pas les aspects de la question concernant l'assurance MRH. La précision assurantielle est correcte, mais la réponse manque de détails sur les franchises en assurance auto, qui sont mentionnées dans les sources."
+Comment fonctionne la subrogation entre assureurs MRH et auto ?,transversal,difficile,gpt-4o-mini,"Cette information ne figure pas dans les documents indexés. Les extraits fournis concernent uniquement la subrogation dans le cadre des contrats d'assurance auto de la MAIF, sans mention d'une interaction spécifique entre les assureurs de multi-risques habitation (MRH) et auto.",1402.7339489985025,813,59,5,0.6179545521736145,5,3,2,4,"La réponse du chatbot est fidèle aux sources fournies, car elle indique correctement que les documents ne mentionnent pas spécifiquement la subrogation entre assureurs MRH et auto. Cependant, elle n'est que partiellement pertinente car elle ne répond pas directement à la question posée, qui concerne le fonctionnement de la subrogation entre ces deux types d'assurances. La réponse est incomplète car elle ne couvre pas les aspects des conventions IRSA et CIDRE qui sont pertinents pour la question. En termes de précision assurantielle, la réponse est globalement correcte, mais elle manque de détails sur les conventions spécifiques qui régissent les interactions entre assureurs MRH et auto."
+Quels sont les droits de l'assuré en cas de désaccord avec l'expertise ?,transversal,difficile,gpt-4o-mini,"En cas de désaccord avec l'expertise, l'assuré dispose de plusieurs droits selon les extraits fournis.
+
+1. **Contre-expertise** : Si l'assuré n'est pas d'accord avec les conclusions de l'expert missionné par l'assureur, il a la possibilité de saisir un autre expert de son choix pour réaliser une contre-expertise. Les deux experts se rencontreront afin d'assurer le caractère contradictoire de la procédure. Chaque partie est responsable des frais et honoraires de son propre expert (Source 1 — MAIF — auto).
+
+2. **Désignation d'un arbitre** : En cas de désaccord sur les conclusions de l'expertise, il est également possible de procéder à la désignation d'un arbitre, suivant les mêmes modalités que celles prévues pour la contre-expertise (Source 3 — MAIF — auto).
+
+3. **Médiation et recours judiciaire** : L'assuré peut également faire appel à un dispositif de règlement des litiges proposé par l'assureur, qui vise à garantir la transparence et le respect de ses droits. De plus, en cas de désaccord sur les conditions de mise en œuvre du contrat, l'assuré a le droit d'intenter une action en justice pour résoudre le différend (Source 4 — MAIF — auto).
+
+4. **Désignation d'un expert par le tribunal** : Si les experts désignés par les parties ne parviennent pas à s'entendre, la désignation d'un troisième expert peut être effectuée par le Président du Tribunal judiciaire du lieu du sinistre (Source 5 — Harmonie Mutuelle — mrh).
+
+Ces droits permettent à l'assuré de contester les conclusions de l'expertise et de chercher une résolution équitable en cas de désaccord.",2999.9223000049824,776,370,5,0.6991706728935242,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, reprenant les différents droits de l'assuré en cas de désaccord avec l'expertise, tels que la contre-expertise, la désignation d'un arbitre, la médiation, le recours judiciaire, et la désignation d'un expert par le tribunal. Elle est pertinente car elle répond directement à la question posée. La réponse est complète, couvrant tous les aspects mentionnés dans les sources. Enfin, la terminologie et les concepts d'assurance sont utilisés correctement, sans erreurs."
+Quel est l'impact de la loi Hamon sur les contrats d'assurance ?,transversal,facile,gpt-4o-mini,"La loi Hamon, mentionnée dans l'extrait de la MACSF, a un impact sur la résiliation des contrats d'assurance. Selon l'article L. 113-15-2 du Code, la résiliation doit être effectuée par lettre recommandée, y compris par voie électronique, par le nouvel assureur. Cela signifie que les assurés peuvent changer d'assureur plus facilement, ce qui leur permet de bénéficier de meilleures conditions ou tarifs.
+
+Cependant, les extraits fournis ne précisent pas d'autres aspects de la loi Hamon ou son impact sur les garanties ou les obligations des assureurs. 
+
+En résumé, l'impact principal de la loi Hamon sur les contrats d'assurance, selon la source, concerne la facilité de résiliation des contrats (Source : MACSF — mrh).",1969.5446209952934,741,165,5,0.5592181205749511,5,5,3,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant correctement l'article L. 113-15-2 du Code des assurances et la procédure de résiliation par le nouvel assureur. Elle est pertinente car elle répond directement à la question posée sur l'impact de la loi Hamon. Cependant, elle n'est pas complète car elle ne mentionne pas la possibilité de résiliation à tout moment après la première année, un aspect important de la loi Hamon. La précision assurantielle est parfaite, car les termes et concepts utilisés sont corrects."
+Comment fonctionne la prescription en assurance ?,transversal,difficile,gpt-4o-mini,"La prescription en assurance désigne le délai au-delà duquel aucune action n'est plus recevable. Voici les principales règles concernant la prescription selon les extraits fournis :
+
+1. **Délai général de prescription** : En règle générale, toute action dérivant d'un contrat d'assurance est prescrite par deux ans à compter de l'événement qui lui donne naissance. Ce délai commence à courir à partir du moment où l'assuré ou l'assureur a eu connaissance du sinistre (Source 2 — MAIF — auto). 
+
+2. **Cas spécifiques** : Pour les contrats d'assurance concernant les dommages corporels, en cas de décès, la prescription est portée à dix ans au bénéfice des ayants droit (Source 2 — MAIF — auto). De plus, dans les contrats d'assurance sur la vie, lorsque le bénéficiaire est distinct du souscripteur, la prescription est également de dix ans (Source 4 — MAAF — mrh).
+
+3. **Interruption de la prescription** : La prescription peut être interrompue dans plusieurs cas, notamment après un sinistre lorsqu'un expert a été désigné ou par l'envoi d'une lettre recommandée avec accusé de réception, soit par l'assureur en cas de non-paiement de la prime, soit par l'assuré concernant le règlement de l'indemnité (Source 1 — Harmonie Mutuelle — mrh).
+
+En résumé, la prescription en assurance est généralement de deux ans, mais elle peut être prolongée à dix ans dans certains cas, et elle peut être interrompue par des actions spécifiques. 
+
+Sources :
+- MAIF — auto
+- MAAF — mrh
+- Harmonie Mutuelle — mrh",4180.667500004347,741,352,5,0.6054206967353821,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, reprenant les informations clés sur la prescription en assurance, y compris les délais généraux et spécifiques, ainsi que les conditions d'interruption. Elle est pertinente car elle répond directement à la question posée. La réponse est complète, couvrant tous les aspects mentionnés dans les sources, et utilise une terminologie assurantielle précise et correcte."
+Quelles sont les obligations de l'assuré en matière de déclaration de risque ?,transversal,moyen,gpt-4o-mini,"L'assuré a plusieurs obligations en matière de déclaration de risque, qui se répartissent en différentes phases de la vie du contrat.
+
+1. **Lors de la souscription du contrat** : L'assuré doit répondre exactement aux questions posées par l'assureur afin de permettre à ce dernier de connaître et d'apprécier le risque à assurer. Il doit également fournir tous les documents justificatifs demandés par l'assureur et régler la cotisation indiquée au contrat (Source 1 — MAIF — auto).
+
+2. **En cours de contrat** : L'assuré doit déclarer dans un délai de 15 jours toute circonstance nouvelle qui pourrait aggraver les risques pris en charge ou en créer de nouveaux. Cela inclut des éléments tels que tout changement de profession, de conducteur principal du véhicule assuré, ou toute modification de l'usage du véhicule assuré (Source 1 — MAIF — auto ; Source 5 — MAIF — auto).
+
+3. **En cas de sinistre** : L'assuré doit déclarer tout événement susceptible de mettre en jeu l’une des garanties souscrites dans les 5 jours ouvrés suivant la date à laquelle il en a pris connaissance. En cas de vol ou de tentative de vol, il est également nécessaire de déposer plainte auprès des autorités compétentes et de fournir le récépissé délivré (Source 4 — MAIF — auto).
+
+Ces obligations visent à garantir que l'assureur dispose des informations nécessaires pour évaluer correctement le risque et adapter les garanties en conséquence.",3328.3497010052088,762,313,5,0.6725338220596313,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, reprenant les obligations de l'assuré lors de la souscription, en cours de contrat, et en cas de sinistre. Elle est pertinente car elle répond directement à la question posée sur les obligations de déclaration de risque. La réponse est complète, couvrant tous les aspects mentionnés dans les sources, y compris les délais et les types de changements à déclarer. Enfin, la précision assurantielle est excellente, avec une utilisation correcte des termes et concepts d'assurance."
+Le devoir de conseil de l'assureur s'applique-t-il aux contrats en ligne ?,transversal,difficile,gpt-4o-mini,"Le devoir de conseil de l'assureur s'applique effectivement aux contrats d'assurance souscrits à distance, y compris en ligne. Selon l'article 112-2-1 du Code des assurances, la fourniture d'opérations d'assurance à distance est encadrée par des règles spécifiques qui s'appliquent lors de la conclusion du contrat initial. Cela implique que l'assureur doit fournir les informations nécessaires pour que le souscripteur puisse prendre une décision éclairée, même dans le cadre d'un contrat souscrit à distance (Source 1 — AXA — santé).
+
+De plus, il est précisé que ces règles s'appliquent aux souscripteurs agissant en dehors de toute activité commerciale ou professionnelle, ce qui renforce l'idée que le devoir de conseil est une obligation pour l'assureur, peu importe le mode de souscription (Source 2 — AXA — santé).
+
+En résumé, le devoir de conseil de l'assureur s'applique aux contrats d'assurance en ligne, conformément aux dispositions du Code des assurances.",2417.080409002665,775,215,5,0.593469762802124,3,4,3,3,"La réponse du chatbot est globalement fidèle aux sources fournies, mais elle manque de précision sur certains aspects. Elle mentionne correctement que le devoir de conseil s'applique aux contrats souscrits à distance, mais elle ne précise pas que cela inclut la fourniture d'un document d'information (IPID) et la formulation d'une recommandation personnalisée, comme indiqué dans la réponse de référence. La pertinence est bonne car la réponse aborde directement la question posée, mais elle n'est pas exhaustive car elle ne couvre pas tous les aspects du devoir de conseil. En termes de précision assurantielle, la réponse est correcte mais pourrait être améliorée en incluant des détails supplémentaires sur les obligations spécifiques de l'assureur en ligne."
+Comment fonctionne la convention IRSA entre assureurs auto ?,transversal,difficile,gpt-4o-mini,Cette information ne figure pas dans les documents indexés. Les extraits fournis ne contiennent pas de détails concernant la convention IRSA entre assureurs auto.,987.074461998418,519,32,5,0.5297109127044678,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, car elle indique clairement que l'information demandée n'est pas présente dans les documents indexés. Elle est pertinente car elle répond directement à la question en précisant l'absence d'information. La réponse est complète dans le contexte des sources disponibles, et elle est assurantiellement précise car elle ne fait aucune erreur sur les concepts d'assurance."
+Quelle est la différence entre valeur à neuf et valeur vénale en assurance ?,transversal,moyen,gpt-4o-mini,"La différence entre la valeur à neuf et la valeur vénale en assurance est la suivante :
+
+1. **Valeur à neuf** : Cette valeur correspond au coût de remplacement d'un bien par un bien équivalent neuf, sans tenir compte de la vétusté. Dans le cas des biens mobiliers, l'indemnisation en valeur à neuf ne s'applique pas aux biens précieux, qui sont indemnisés en valeur vénale (Source 5 — MAIF — auto).
+
+2. **Valeur vénale** : Il s'agit de la valeur marchande d'un bien au jour du sinistre, c'est-à-dire le prix pratiqué pour un objet équivalent sur le marché de la revente. Pour les autres biens mobiliers, l'indemnisation se fait à concurrence de leur valeur vénale au jour du sinistre (Source 1 — MAIF — auto et Source 5 — MAIF — auto).
+
+En résumé, la valeur à neuf se réfère à un remplacement sans déduction pour vétusté, tandis que la valeur vénale prend en compte la valeur de revente du bien au moment du sinistre.",2699.736550996022,851,236,5,0.5999686360359192,4,5,4,5,"La réponse du chatbot est globalement fidèle aux sources, bien qu'elle ne mentionne pas explicitement que la valeur vénale tient compte de la vétusté, ce qui est implicite dans la définition de la valeur vénale. La réponse est pertinente et répond directement à la question posée. Elle couvre les principaux aspects de la différence entre valeur à neuf et valeur vénale, mais pourrait être plus complète en expliquant que la valeur à neuf est souvent une option plus coûteuse. Les termes et concepts d'assurance sont utilisés correctement."
+Quel est le délai de déclaration de sinistre en assurance habitation ?,mrh,facile,claude-haiku-4-5-20251001,"# Délai de déclaration de sinistre en assurance habitation
+
+En assurance habitation, le délai de déclaration dépend de la nature du sinistre :
+
+## Cas général
+Vous devez déclarer le sinistre **dès que vous en avez connaissance**, par écrit ou verbalement contre récépissé. (Source : **Harmonie Mutuelle — MRH**)
+
+## Cas du vol ou tentative de vol
+Le délai est réduit à **2 jours ouvrés** à compter de la connaissance de l'événement. (Source : **Harmonie Mutuelle — MRH** et **MAAF — MRH**)
+
+## Point important
+Le non-respect de ces délais peut entraîner une **déchéance de vos droits**, sauf en cas de force majeure ou de cas fortuit.
+
+**Note** : Les extraits fournis couvrent principalement les délais pour vol et dommages généraux. Pour d'autres types de sinistres spécifiques en habitation (incendie, dégâts des eaux, etc.), cette information ne figure pas dans les documents indexés.",3311.790418003511,1006,282,5,0.7251264691352844,5,5,4,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant les délais de déclaration pour les cas généraux et de vol, ainsi que la possibilité de déchéance des droits en cas de non-respect des délais. Elle est pertinente car elle répond directement à la question posée. Cependant, elle n'aborde pas le délai spécifique pour les catastrophes naturelles, ce qui affecte légèrement la complétude. Les termes et concepts d'assurance sont utilisés correctement."
+Quelles sont les exclusions de garantie pour un dégât des eaux en MRH ?,mrh,moyen,claude-haiku-4-5-20251001,"# Exclusions de garantie pour les dégâts des eaux en MRH
+
+Sur la base des extraits fournis, voici les exclusions de garantie pour les dégâts des eaux :
+
+## Exclusions liées à l'humidité et à la condensation
+Selon **MAAF (contrat MRH)**, ne sont pas garantis :
+- Les dommages causés par l'humidité, la condensation, le défaut d'aération
+- Les moisissures, les champignons et la mérule, lorsqu'ils ne sont pas la conséquence d'un sinistre garanti
+
+## Exclusions liées à l'entretien et à la maintenance
+Toujours selon **MAAF (contrat MRH)**, sont exclues :
+- L'engorgement des chéneaux et gouttières du fait de l'absence de nettoyage
+- Le décollement des rives, faitages, solins, entourages et chapeaux de cheminées
+- L'absence ou le décollement des joints d'étanchéité entre ouvertures et maçonneries
+- Les décollements apparents d'enduit sur façade
+
+## Exclusion relative aux canalisations
+Selon **MAAF (contrat MRH)**, la surconsommation d'eau due à une fuite d'une canalisation encastrée ou enterrée dans un bâtiment assuré n'est pas couverte.
+
+**Note :** Ces informations proviennent des extraits MAAF disponibles. D'autres assureurs (MACSF, Harmonie Mutuelle) sont mentionnés dans les sources, mais leurs exclusions spécifiques ne sont pas détaillées dans les extraits fournis.",3902.1578489991953,1141,430,5,0.6475081086158753,5,5,4,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, reprenant précisément les exclusions mentionnées. Elle est pertinente car elle répond directement à la question posée sur les exclusions de garantie pour les dégâts des eaux en MRH. La complétude est légèrement inférieure à parfaite car elle ne mentionne pas certaines exclusions générales comme les infiltrations par façade sans dommage au bâtiment ou les dommages aux biens en sous-sol non déclarés, qui sont souvent des exclusions standards mais non présentes dans les sources fournies. La précision assurantielle est excellente, avec une utilisation correcte des termes et concepts d'assurance."
+Comment fonctionne la franchise en assurance multirisque habitation ?,mrh,facile,claude-haiku-4-5-20251001,"# Fonctionnement de la franchise en assurance multirisque habitation
+
+Selon les documents fournis, voici ce que je peux vous dire sur la franchise :
+
+## Montant de la franchise
+
+**Source : MACSF — Assurance Multirisque Habitation (ART 42)**
+
+Le montant de la franchise générale de votre contrat est mentionné dans vos **conditions particulières**. Cela signifie que vous devez consulter votre document personnalisé pour connaître le montant exact applicable à votre contrat.
+
+## Principe de la franchise
+
+La franchise fonctionne selon le principe suivant : en cas de sinistre garanti par votre contrat d'assurance habitation, vous conservez à votre charge une somme correspondant à cette franchise. L'assureur intervient pour le montant du sinistre au-delà de cette franchise.
+
+## Limitation importante
+
+**Source : MACSF — Conditions Générales Assurance Multirisque Habitation**
+
+Vous ne pouvez pas contracter une assurance supplémentaire pour couvrir la portion du risque constituée par la franchise.
+
+---
+
+**Note** : Les extraits fournis ne contiennent pas de détails supplémentaires sur les modalités de calcul, les franchises spécifiques par type de sinistre, ou les franchises réglementaires applicables à l'habitation. Pour ces informations complémentaires, je vous recommande de consulter l'intégralité de vos conditions générales et particulières.",3931.0372389954864,932,369,5,0.6086961627006531,3,5,3,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle manque de précision sur certains aspects comme les types de franchises (fixe ou proportionnelle) qui ne sont pas mentionnés dans les sources fournies. La réponse est pertinente car elle répond directement à la question posée sur le fonctionnement de la franchise en assurance multirisque habitation. Cependant, elle n'est pas exhaustive car elle ne couvre pas tous les aspects possibles de la franchise, comme les modalités de calcul ou les franchises spécifiques par type de sinistre. En termes de précision assurantielle, la réponse est correcte mais pourrait être améliorée en mentionnant les types de franchises (fixe ou proportionnelle) qui sont des concepts importants en assurance."
+Le contrat MRH couvre-t-il les dommages causés par un animal domestique ?,mrh,moyen,claude-haiku-4-5-20251001,"# Couverture des dommages causés par un animal domestique en MRH
+
+Oui, les contrats MRH couvrent **partiellement** les dommages causés par un animal domestique, mais avec des **exclusions importantes**.
+
+## Ce qui est couvert
+
+Selon **MACSF (MRH)**, la garantie couvre les dommages causés par les animaux de compagnie, notamment :
+- Les dommages matériels et immatériels causés aux voisins et autres tiers
+- Le coût des visites sanitaires obligatoires pour les animaux ayant mordu une personne ou un autre animal
+
+Selon **MAAF (MRH)**, l'assuré et ses colocataires peuvent bénéficier d'un recours en vertu des articles du code civil pour les dommages causés par les animaux.
+
+## Ce qui est exclu
+
+**MACSF (MRH)** exclut explicitement de la couverture :
+- Les dommages causés par les **chiens de première catégorie** (chiens d'attaque) et de **deuxième catégorie** (chiens de garde et de défense), tels que définis par la loi n°99-5 du 6 janvier 1999
+- Les dommages causés par **tous les animaux autres que les animaux de compagnie** (y compris les chevaux)
+
+## Conclusion
+
+La couverture dépend donc du **type d'animal** et de sa **catégorie légale**. Pour connaître les conditions précises de votre contrat, je vous recommande de consulter l'intégralité de votre police d'assurance.",4061.3848280045204,1063,412,5,0.603566026687622,3,5,4,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle mentionne des détails qui ne sont pas explicitement présents dans les extraits fournis, comme les références à MACSF et MAAF, ce qui affecte la fidélité. La pertinence est élevée car la réponse traite directement de la question posée. La complétude est bonne, couvrant à la fois ce qui est couvert et ce qui est exclu, mais elle pourrait être plus précise sur les conditions spécifiques des exclusions. La précision assurantielle est correcte, bien que l'utilisation de termes comme 'partiellement' pourrait être mieux définie en fonction des sources."
+Quelles sont les garanties obligatoires en assurance habitation ?,mrh,facile,claude-haiku-4-5-20251001,"# Réponse concernant les garanties obligatoires en assurance habitation
+
+Basé sur les extraits fournis, je dois être transparent : **cette information ne figure pas dans les documents indexés.**
+
+Les extraits présentent les **garanties proposées par différents assureurs** (MAAF, Harmonie Mutuelle, MACSF) dans leurs contrats d'assurance habitation, mais ils ne précisent pas lesquelles sont **obligatoires par la loi** et lesquelles sont **optionnelles**.
+
+## Ce que les documents montrent :
+
+Les extraits mentionnent que certaines garanties sont :
+- **Incluses dans toutes les formules** (comme la Responsabilité civile location occasionnelle chez MAAF selon la Source 3)
+- **En option** (selon la Source 3 de MAAF)
+- **Spécifiques à certains profils** (par exemple, réservées aux propriétaires hors formule Eco chez MAAF)
+
+Pour obtenir une réponse précise sur les garanties **légalement obligatoires** en assurance habitation, je vous recommande de consulter :
+- Votre contrat complet
+- Un conseiller de votre assureur
+- Les dispositions du Code des assurances français",3900.0656729986076,1029,309,5,0.6681001663208008,5,5,4,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, car il indique clairement que les informations sur les garanties obligatoires ne sont pas présentes dans les documents. La réponse est pertinente car elle adresse directement la question posée en expliquant l'absence d'information dans les sources. Elle est presque complète, car elle mentionne les types de garanties incluses et optionnelles, mais elle aurait pu être plus exhaustive en expliquant ce qui est généralement obligatoire en France, comme la garantie risques locatifs pour les locataires. La précision assurantielle est excellente, car le chatbot utilise correctement les termes et concepts d'assurance."
+Comment est calculée l'indemnisation en cas de vol dans un logement assuré ?,mrh,moyen,claude-haiku-4-5-20251001,"# Indemnisation en cas de vol dans un logement assuré
+
+Sur la base des extraits fournis, voici les éléments relatifs au calcul de l'indemnisation en cas de vol :
+
+## Règle générale
+Les modalités pratiques d'indemnisation sont détaillées dans le chapitre 11 des conditions du contrat (Source 5 — MAAF — MRH), mais ces détails ne figurent pas dans les extraits disponibles.
+
+## Cas particulier : défaut de protection
+**MAAF (MRH)** prévoit une réduction importante de l'indemnité en cas de non-conformité des protections :
+- Si les protections ne sont **pas conformes au niveau indiqué** dans les conditions particulières et que ce défaut a **facilité la réalisation du vol**, l'indemnité est limitée à **20% des capitaux assurés** pour l'habitation et ses dépendances à la même adresse.
+- Pour les dépendances à une autre adresse dans la même commune, l'indemnité est limitée à **20% du plafond prévu au tableau des garanties** (Source 1 — MAAF — MRH).
+
+## Limitation importante
+Cette information ne figure pas dans les documents indexés : le montant exact de l'indemnisation de base (avant application de réductions), les franchises éventuelles, ou les conditions précises de calcul selon la valeur des biens volés.
+
+Je vous recommande de consulter l'intégralité de votre contrat, notamment le chapitre 11 mentionné, pour connaître le détail du calcul d'indemnisation.",5158.698085004289,990,402,5,0.6256149411201477,5,4,3,4,"La réponse du chatbot est fidèle aux sources fournies, notamment en ce qui concerne la réduction de l'indemnité en cas de non-conformité des protections. Cependant, elle manque de pertinence car elle ne répond pas directement à la question sur le calcul de l'indemnisation, se contentant de mentionner des limitations sans expliquer le calcul de base. La complétude est partielle car elle ne couvre pas tous les aspects du calcul de l'indemnisation, tels que le coefficient de vétusté ou les plafonds par catégorie de biens. La précision assurantielle est globalement correcte, mais pourrait être améliorée en incluant des détails sur les franchises et les plafonds."
+Que couvre la garantie catastrophe naturelle en MRH ?,mrh,facile,claude-haiku-4-5-20251001,"# Couverture de la garantie catastrophe naturelle en MRH
+
+Selon les contrats MACSF MRH fournis, voici ce qui est couvert :
+
+## Dommages couverts
+
+La garantie couvre **les dommages matériels directs à l'habitation et aux biens à usage d'habitation** qui résultent de l'intensité anormale d'un agent naturel, lorsque les mesures habituelles de prévention n'ont pu empêcher leur survenance ou n'ont pu être prises (Source 5 — MACSF MRH).
+
+## Frais de relogement d'urgence
+
+La garantie couvre également **les frais de relogement d'urgence des personnes sinistrées dont la résidence principale est rendue impropre pour des raisons de sécurité, de salubrité ou d'hygiène** suite aux dommages (Source 3 — MACSF MRH).
+
+## Condition préalable
+
+**L'état de catastrophe naturelle doit être constaté par un arrêté interministériel publié au Journal Officiel de la République française** pour que la garantie s'applique (Source 2 — MACIF auto, principe similaire applicable).
+
+## Important
+
+Cette information se base sur les extraits fournis. Pour connaître les **montants maximums garantis, les franchises applicables et les exclusions spécifiques** à votre contrat MRH, je vous recommande de consulter l'intégralité de vos conditions particulières.",3757.416103995638,1091,382,5,0.6584488391876221,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant les dommages matériels directs et les frais de relogement d'urgence, ainsi que la condition préalable de l'arrêté interministériel. Elle est pertinente car elle répond directement à la question posée sur la couverture de la garantie catastrophe naturelle en MRH. La réponse est complète, couvrant tous les aspects mentionnés dans les sources, y compris les conditions et les exclusions. Enfin, la terminologie et les concepts d'assurance sont utilisés correctement, sans erreurs."
+Quels sont les recours de l'assureur en cas de sinistre MRH ?,mrh,difficile,claude-haiku-4-5-20251001,"# Les recours de l'assureur en cas de sinistre MRH
+
+Sur la base des extraits fournis, voici les recours disponibles pour l'assureur en assurance Multirisques Habitation :
+
+## Recours contre l'assuré responsable
+
+Selon **MAAF (contrat MRH)**, si une réparation est possible suite à un sinistre, l'assureur peut exercer un recours contre l'assuré dans la limite de l'évaluation des dommages déterminée au contrat.
+
+## Recours malgré une renonciation de l'assuré
+
+**MAAF (contrat MRH)** précise également que même si l'assuré a renoncé à ses droits de recours contre un tiers responsable, l'assureur peut néanmoins exercer un recours **dans la limite de l'assurance de ce tiers**, si la responsabilité de ce dernier est assurée.
+
+## Limitation importante
+
+Il est important de noter que selon **MAIF (contrat auto)**, les déchéances ne sont pas opposables aux victimes ou à leurs ayants droit. L'assureur paie l'indemnité pour le compte de l'assuré responsable, puis peut exercer une action en remboursement contre ce dernier.
+
+---
+
+**Note** : Les extraits fournis ne contiennent pas d'informations détaillées sur l'ensemble des recours possibles de l'assureur MRH. Pour une liste complète, je vous recommande de consulter votre contrat complet ou votre assureur directement.",3920.6352360051824,1071,394,5,0.6229845762252808,3,3,2,3,"La réponse du chatbot est globalement fidèle aux sources, mais elle contient des imprécisions, notamment en mentionnant MAAF au lieu de MAIF. La pertinence est partielle car la réponse ne couvre pas tous les recours possibles, comme le recours subrogatoire mentionné dans la réponse de référence. La complétude est faible car elle ne couvre pas tous les aspects des recours de l'assureur en cas de sinistre MRH. La précision assurantielle est correcte dans l'ensemble, mais il manque des détails importants comme la subrogation et les conséquences d'une fausse déclaration."
+Comment résilier un contrat d'assurance habitation ?,mrh,facile,claude-haiku-4-5-20251001,"# Comment résilier un contrat d'assurance habitation
+
+Voici les modalités de résiliation selon les assureurs :
+
+## Modalités générales de résiliation
+
+**Harmonie Mutuelle** (MRH) : Vous pouvez résilier votre contrat par vous-même ou l'assureur peut le résilier par lettre recommandée adressée à votre dernier domicile connu.
+
+**MAAF** (MRH) : La résiliation doit être notifiée par :
+- Déclaration auprès de leurs conseillers (en agence ou par téléphone)
+- Lettre ou support durable (e-mail, espace client sur maaf.fr ou application mobile MAAF et Moi)
+
+## Cas particuliers
+
+**MAAF** (MRH) : Si l'assureur n'a pas adressé d'avis d'échéance annuelle rappelant la date limite de résiliation, vous pouvez mettre un terme au contrat à tout moment, à compter du lendemain de l'envoi de la notification.
+
+**MACSF** (MRH) : Vous pouvez renoncer à votre contrat lorsque celui-ci a été conclu à distance ou lors d'une opération de démarchage.
+
+**Harmonie Mutuelle** (MRH) : En cas de changement aggravant le risque (hausse de prime), vous disposez de **30 jours** pour accepter ou refuser la nouvelle prime.
+
+---
+
+*Note : Les modalités peuvent varier selon votre assureur spécifique. Je vous recommande de consulter directement votre contrat ou votre assureur pour connaître les conditions exactes applicables à votre situation.*",4176.092314002744,1077,427,5,0.6631218433380127,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources, mais elle inclut des informations non présentes dans les sources, comme les mentions spécifiques à Harmonie Mutuelle et MACSF, qui ne sont pas mentionnées dans les extraits fournis. La pertinence est partielle car la réponse ne couvre pas directement tous les aspects de la question posée, notamment la résiliation après la première année selon la loi Hamon. La complétude est moyenne car elle mentionne plusieurs modalités de résiliation mais omet des détails importants comme la résiliation après un an sans motif. Enfin, la précision assurantielle est correcte mais pourrait être améliorée en mentionnant explicitement la loi Hamon et en évitant les références à des assureurs non mentionnés dans les sources."
+La garantie bris de glace couvre-t-elle les panneaux solaires en MRH ?,mrh,difficile,claude-haiku-4-5-20251001,"# Réponse concernant la couverture des panneaux solaires en bris de glace MRH
+
+Oui, la garantie bris de glace couvre les panneaux solaires en Multirisques Habitation, mais **uniquement pour la formule Excellence** chez MACSF.
+
+## Détails de la couverture
+
+Selon **MACSF — MRH** (Source 3), la garantie **""Bris de glace renforcé""** est étendue pour la formule Excellence aux :
+- Survitrages mobiles
+- Vitres d'insert
+- Vitres d'appareils électroménagers
+- **Panneaux solaires et photovoltaïques en toiture ou montés sur châssis scellés au sol**
+
+## Important
+
+Cette couverture spécifique des panneaux solaires n'est disponible que si vous avez souscrit la **formule Excellence** de MACSF. Pour les autres formules ou assureurs, cette information ne figure pas dans les documents indexés.",3314.971712999977,1103,259,5,0.6202555894851685,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, notamment la source 3 qui mentionne explicitement que la garantie 'Bris de glace renforcé' couvre les panneaux solaires pour la formule Excellence. La réponse est pertinente car elle répond directement à la question posée concernant la couverture des panneaux solaires en MRH. Elle est complète car elle précise les conditions spécifiques (formule Excellence) sous lesquelles cette couverture est applicable. Enfin, la terminologie et les concepts d'assurance sont utilisés correctement, sans erreurs."
+Quelles sont les conditions pour bénéficier de la garantie assistance en MRH ?,mrh,moyen,claude-haiku-4-5-20251001,"# Conditions pour bénéficier de la garantie assistance en MRH
+
+Sur la base des extraits fournis, voici les conditions identifiées :
+
+## Chez Harmonie Mutuelle
+Selon le contrat MRH de **Harmonie Mutuelle**, les prestations d'assistance sont mises en œuvre par **IMA ASSURANCES**. Les garanties d'assistance habitation en cas de sinistre s'appliquent aux **résidences principales ou secondaires couvertes par un contrat d'assurance Multirisques Habitation (MRH)** [Source 2].
+
+## Chez MACSF
+Pour **MACSF**, la garantie d'assistance en MRH est une **garantie optionnelle**. Elle s'adresse à la personne physique ayant souscrit un contrat « Multirisque Habitation » avec l'option « Assistance Multirisque Habitation » pour son propre compte ou pour le compte d'un tiers. Cette garantie doit être **spécialement mentionnée aux conditions particulières** du contrat [Source 4].
+
+## Point important
+Les conditions précises de mise en œuvre et les modalités complètes de ces garanties ne sont pas détaillées dans les extraits fournis. Pour connaître l'intégralité des conditions (délais, procédures, exclusions, etc.), je vous recommande de consulter vos conditions particulières ou de contacter directement votre assureur.",3320.92944499891,911,357,5,0.6414657354354858,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources, mais elle mentionne des informations non présentes dans les extraits, comme les noms d'assureurs spécifiques (Harmonie Mutuelle, MACSF) qui ne sont pas mentionnés dans les sources. La pertinence est partielle car la réponse ne répond pas directement à la question des conditions pour bénéficier de la garantie assistance en MRH, mais plutôt à des aspects généraux de la garantie. La complétude est moyenne car elle mentionne des éléments importants comme la nécessité d'avoir un contrat MRH et l'option d'assistance, mais elle ne couvre pas tous les aspects possibles comme les délais ou exclusions. Enfin, la précision assurantielle est correcte, mais pas parfaite, car elle ne mentionne pas les détails spécifiques des garanties d'assistance en MRH, comme le relogement temporaire ou le transport de meubles, qui sont typiquement couverts."
+Comment déclarer un sinistre dégât des eaux avec le constat amiable ?,mrh,facile,claude-haiku-4-5-20251001,"# Déclaration d'un sinistre dégât des eaux
+
+Basé sur les documents fournis, voici ce que je peux vous dire :
+
+## Déclaration du sinistre
+
+Pour un **dégât des eaux**, vous devez contacter votre assureur pour déclarer le sinistre. Selon **Harmonie Mutuelle (contrat MRH)**, vous devez déclarer le dégât des eaux **dans les 5 jours ouvrés** en contactant VYV CONSEIL. Vous devrez indiquer les coordonnées de tout tiers concerné et de son assureur, ainsi que fournir toutes les pièces justificatives demandées.
+
+## Concernant le constat amiable
+
+**Cette information ne figure pas dans les documents indexés.** 
+
+Les extraits fournis mentionnent le constat amiable uniquement dans le contexte des **sinistres automobiles (MACIF)**, où il est recommandé de rédiger un constat amiable en cas d'accident matériel de la circulation. Cependant, aucun document ne précise si le constat amiable s'applique également aux sinistres dégât des eaux en assurance MRH.
+
+## Avant les réparations
+
+Selon **MACIF (auto)**, vous devez attendre l'accord de votre assureur avant toute réparation, car l'assureur doit pouvoir constater la réalité, les causes et l'étendue du sinistre.
+
+Je vous recommande de contacter directement votre assureur pour connaître les modalités spécifiques de déclaration pour votre contrat MRH.",4112.163911995594,1065,411,5,0.6424944877624512,5,4,3,4,"La réponse du chatbot est fidèle aux sources fournies, car elle ne mentionne que les informations présentes dans les documents. Elle est pertinente car elle aborde la déclaration du sinistre dégât des eaux, mais elle ne répond pas directement à la question sur le constat amiable pour ce type de sinistre, ce qui affecte la pertinence. La complétude est partielle car elle ne couvre pas l'aspect du constat amiable pour les dégâts des eaux, contrairement à la réponse de référence. La précision assurantielle est bonne, mais elle pourrait être améliorée en expliquant le rôle du constat amiable dans le contexte des dégâts des eaux, même si les sources ne le mentionnent pas explicitement."
+La responsabilité civile MRH couvre-t-elle les dommages lors d'un déménagement ?,mrh,moyen,claude-haiku-4-5-20251001,"# Oui, la responsabilité civile MRH couvre les dommages lors d'un déménagement
+
+## Étendue de la couverture
+
+Selon **MAAF (contrat MRH)**, la garantie de responsabilité civile couvre **pendant la durée du déménagement** :
+
+- Les dommages corporels ou matériels causés à un tiers résultant d'un accident
+- Les dommages immatériels consécutifs à un dommage corporel ou matériel garanti
+- Les dommages causés aux tiers engageant la responsabilité de l'assuré, y compris ceux causés par une personne portant bénévolement assistance à l'assuré
+
+## Protection juridique
+
+**MAAF (contrat MRH)** propose également une **protection juridique déménagement** qui vous conseille et vous assiste en cas de litige résultant d'un manquement aux obligations contractuelles avec :
+- Le propriétaire (si vous étiez locataire du logement précédent)
+- La société effectuant le déménagement
+
+## Important
+
+Cette couverture s'applique spécifiquement **pendant la durée du déménagement**. Pour connaître les limites de garantie (montants couverts) et les conditions précises, je vous recommande de consulter votre contrat complet, car ces informations ne figurent pas dans les extraits fournis.",3715.826890002063,1062,351,5,0.6272784471511841,3,5,3,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle mentionne des détails non explicitement présents dans les extraits fournis, comme l'association avec MAAF, ce qui n'est pas mentionné dans les sources. La réponse est pertinente car elle répond directement à la question posée. Cependant, elle n'est pas complète car elle ne mentionne pas l'exclusion importante concernant l'intervention d'un déménageur professionnel, qui est présente dans la réponse de référence. En termes de précision assurantielle, la réponse est correcte dans l'ensemble, mais elle pourrait être améliorée en incluant l'exclusion mentionnée."
+Que se passe-t-il si l'assuré ne paie pas sa prime MRH ?,mrh,moyen,claude-haiku-4-5-20251001,"# Réponse concernant le non-paiement de prime MRH
+
+Cette information ne figure pas dans les documents indexés.
+
+Les extraits fournis traitent principalement de la **transmission de propriété** (changement de propriétaire) et de la **déchéance en cas de manquement déclaratif**, mais ils ne précisent pas explicitement les conséquences du non-paiement de prime MRH.
+
+**Ce que les documents mentionnent :**
+
+Selon la **Source 3 (MAAF — MRH)**, l'assureur se réserve le droit de **refuser la prise en charge du sinistre (déchéance)** en cas de manquement qui lui aurait causé un préjudice. Cependant, cette disposition semble concerner un manquement déclaratif plutôt que spécifiquement le non-paiement de prime.
+
+**Pour obtenir une réponse précise** sur les conséquences du non-paiement de votre prime MRH, je vous recommande de consulter directement votre contrat complet ou de contacter votre conseiller MAAF en agence, par téléphone ou via votre espace client sur maaf.fr.",3686.9046399951912,916,301,5,0.5807244777679443,5,3,3,3,"La réponse du chatbot est fidèle aux sources fournies, car elle indique correctement que les documents ne traitent pas explicitement du non-paiement de la prime MRH. Cependant, elle n'est que partiellement pertinente et complète, car elle ne répond pas directement à la question posée et ne couvre pas tous les aspects, notamment la procédure standard de mise en demeure, suspension et résiliation. En termes de précision assurantielle, la réponse est globalement correcte, mais elle manque de détails sur les procédures spécifiques liées au non-paiement des primes."
+La MRH couvre-t-elle le télétravail et le matériel professionnel à domicile ?,mrh,difficile,claude-haiku-4-5-20251001,"# Couverture du télétravail en MRH
+
+## Télétravail
+
+Oui, la MRH couvre le télétravail, mais sous certaines conditions.
+
+**Harmonie Mutuelle** (contrat MRH « Assurance Habitation Résidence Confort ») couvre explicitement les locaux utilisés pour le télétravail, à condition que :
+- L'activité soit **exclusivement ou purement administrative**
+- Il n'y ait **pas de réception de clientèle ni de stockage de marchandises**
+
+## Matériel professionnel à domicile
+
+**Cette information ne figure pas dans les documents indexés.** Les extraits fournis ne précisent pas si le matériel professionnel utilisé à domicile (ordinateur, mobilier de bureau, etc.) est couvert par la garantie MRH.
+
+Je vous recommande de consulter directement votre contrat complet ou de contacter votre assureur pour connaître les conditions précises de couverture du matériel professionnel à domicile.",3315.964396002528,841,261,5,0.5082437992095947,5,5,4,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, notamment en ce qui concerne la couverture du télétravail par le contrat MRH de WAKAM. La réponse est pertinente car elle répond directement à la question posée sur la couverture du télétravail et du matériel professionnel. Cependant, elle n'est pas complètement exhaustive car elle ne mentionne pas la possibilité de couverture du matériel professionnel sous certaines conditions, comme indiqué dans la réponse de référence. La précision assurantielle est excellente, car les termes et concepts utilisés sont corrects et bien expliqués."
+Quelles sont les garanties de base d'une assurance auto ?,auto,facile,claude-haiku-4-5-20251001,"# Les garanties de base d'une assurance auto
+
+## Garantie obligatoire
+
+Selon **MAIF (auto)**, la garantie de base et obligatoire est la **responsabilité civile**, qui couvre le conducteur contre les conséquences des dommages matériels ou corporels causés par son véhicule à un tiers.
+
+## Garanties complémentaires incluses
+
+Au-delà de cette obligation légale, **MAIF (auto)** précise que l'assurance auto inclut également des garanties complémentaires :
+
+- **Dommages matériels au véhicule assuré**
+- **Dommages corporels du conducteur**, avec notamment :
+  - Indemnisation des frais médicaux restés à charge (plafond de 1 400 €)
+  - Services d'aide à la personne et assistance à domicile (plafond de 700 €)
+- **Services d'assistance aux véhicules et aux personnes**
+
+## Remarque importante
+
+Les sources **MACIF (auto)** mentionnent que les garanties complémentaires (telles que les dommages par accident, incendie, vol, bris de glace, événements climatiques, etc.) ne sont accordées que **si elles sont mentionnées comme souscrites dans vos conditions particulières**. Elles ne sont donc pas systématiquement incluses dans tous les contrats.
+
+Pour connaître précisément les garanties de votre contrat personnel, consultez vos conditions particulières.",3435.5076200008625,1059,372,5,0.6272129654884339,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant correctement la responsabilité civile comme garantie obligatoire et les garanties complémentaires possibles. Elle est pertinente car elle répond directement à la question posée sur les garanties de base d'une assurance auto. La réponse est complète, couvrant à la fois la garantie obligatoire et les garanties complémentaires, tout en précisant que certaines garanties ne sont incluses que si elles sont souscrites. Enfin, la terminologie et les concepts d'assurance sont utilisés avec précision, sans erreurs."
+Comment fonctionne le bonus-malus en assurance auto ?,auto,facile,claude-haiku-4-5-20251001,"# Comment fonctionne le bonus-malus en assurance auto ?
+
+## Définition et coefficient de base
+
+Selon **MACIF Auto**, le coefficient bonus-malus fonctionne sur la base d'un coefficient d'origine fixé à **1**. Ce coefficient s'applique sur votre cotisation de référence et figure sur votre avis d'échéance (Source 4).
+
+## Bonus (réduction)
+
+Un coefficient **inférieur à 1** correspond à un bonus. Par exemple, un coefficient de 0,50 représente **50 % de bonus** (Source 4).
+
+Le coefficient bonus-malus évolue en **réduction après chaque période annuelle sans sinistre engageant votre responsabilité**. Il est réduit de :
+- **5 %** par rapport au coefficient de l'année précédente (cas général)
+- **7 %** si le véhicule est assuré en Usage privé avec déplacements professionnels réguliers
+
+Le coefficient de réduction ne peut pas descendre en dessous de **0,50** (Source 1 et 5).
+
+## Malus (augmentation)
+
+Un coefficient **supérieur à 1** correspond à un malus. Par exemple, un coefficient de 1,25 représente **25 % de malus** (Source 4).
+
+Chaque sinistre engageant votre responsabilité majore le coefficient de :
+- **25 %** (cas général)
+- **20 %** si le véhicule est assuré en Usage privé avec déplacements professionnels réguliers
+
+Cette majoration s'applique sur le coefficient de l'année précédente. Le coefficient maximal est de **3,5** (Source 3 et 7).
+
+Si votre responsabilité n'est que **partiellement engagée**, la majoration est réduite de moitié (Source 3).
+
+## Périodicité d'évolution
+
+Le coefficient évolue à **chaque échéance annuelle**, en fonction des sinistres des 12 mois précédant de 2 mois la date d'échéance (Source 2).",4791.718241998751,1062,516,5,0.6854602575302124,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, reprenant les informations exactes sur le fonctionnement du bonus-malus, y compris les pourcentages de réduction et d'augmentation, ainsi que les conditions spécifiques pour les usages privés avec déplacements professionnels réguliers. Elle est pertinente car elle répond directement à la question posée en expliquant clairement le système de bonus-malus. La réponse est complète, couvrant tous les aspects mentionnés dans les sources, tels que la définition du coefficient, les conditions de réduction et d'augmentation, et la périodicité d'évolution. Enfin, la terminologie et les concepts d'assurance sont utilisés correctement, sans erreurs."
+Quelles sont les exclusions de garantie en assurance auto pour le vol ?,auto,moyen,claude-haiku-4-5-20251001,"# Exclusions de garantie pour le vol en assurance auto
+
+Sur la base des contrats MACIF et MAIF fournis, voici les exclusions applicables au vol en assurance auto :
+
+## Exclusions principales (MACIF)
+
+**Le vol du véhicule n'est pas garanti dans les cas suivants :**
+
+- **Vol avec clé accessible** : Le vol du véhicule alors qu'une clé du véhicule est à l'intérieur, sur ou sous le véhicule (sauf exception pour vol par effraction d'un garage privatif, clos et fermé à clé) — *Source : MACIF auto*
+
+- **Vol par menace ou violence** : Le vol commis par menace ou violence à l'encontre du propriétaire — *Source : MACIF auto*
+
+## Exclusion spécifique (MAIF)
+
+- **Escroquerie ou abus de confiance** : La garantie véhicule de remplacement (en cas de disparition du véhicule suite à un vol) n'est pas mise en œuvre en cas d'escroquerie ou d'abus de confiance — *Source : MAIF auto*
+
+## À noter
+
+Les contrats MACIF et MAIF font également référence à des **« Exclusions communes à toutes les garanties »** qui s'appliquent également au vol, mais le détail complet de ces exclusions communes ne figure pas dans les extraits fournis.",3684.6648920036387,1051,351,5,0.6950872659683227,5,5,4,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant les exclusions spécifiques telles que le vol avec clé accessible et l'escroquerie ou abus de confiance. Elle est pertinente car elle répond directement à la question posée sur les exclusions de garantie pour le vol en assurance auto. Cependant, elle n'est pas totalement exhaustive car elle ne couvre pas toutes les exclusions possibles mentionnées dans la réponse de référence, comme le vol par un membre de la famille ou le vol non déclaré aux autorités sous 24h. La terminologie et les concepts d'assurance sont correctement utilisés."
+Comment est indemnisé un véhicule en cas de perte totale ?,auto,moyen,claude-haiku-4-5-20251001,"# Indemnisation en cas de perte totale du véhicule
+
+## Définition de la perte totale
+
+Selon **MACIF (contrat auto)**, il y a perte totale du véhicule lorsque :
+- Le montant des réparations est supérieur à la valeur vénale du véhicule avant le sinistre, **ou**
+- Le véhicule est déclaré techniquement irréparable par l'expert, **ou**
+- Le véhicule est volé et non retrouvé dans les 30 jours suivant la déclaration du vol.
+
+## Montant de l'indemnisation
+
+**MACIF (contrat auto)** indemnise selon les modalités suivantes :
+
+- **Pendant les 6 premiers mois** suivant la date de première immatriculation : prix d'acquisition du véhicule (sauf pour les véhicules en LOA ou LDD, où c'est la valeur de remplacement)
+
+- **Au-delà de 6 mois** : valeur de remplacement du véhicule, avec un minimum de **1 000 €** (porté à **1 600 €** si le contrat a plus de 5 ans)
+
+- **Pour les remorques** : valeur de remplacement
+
+## Cas particulier des véhicules en LOA ou LLD
+
+En cas de perte totale, **MACIF** indemnise en priorité la société de location (propriétaire du véhicule) sur la base de sa créance et dans la limite de la valeur de remplacement. Si un solde reste disponible, il vous est versé.",3437.988266996399,1084,406,5,0.6897139549255371,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, reprenant exactement les conditions de perte totale et les modalités d'indemnisation décrites. Elle est pertinente car elle répond directement à la question posée sur l'indemnisation en cas de perte totale. La réponse est complète, couvrant tous les aspects mentionnés dans les sources, y compris les cas particuliers pour les véhicules en LOA ou LLD. Enfin, la terminologie et les concepts d'assurance sont utilisés correctement, sans erreurs."
+Que couvre la garantie dommages tous accidents en auto ?,auto,facile,claude-haiku-4-5-20251001,"# Couverture de la garantie Dommages par accident et actes de vandalisme
+
+Selon les documents MACIF Auto fournis, voici ce qui est couvert par cette garantie :
+
+## Ce qui est garanti
+
+La garantie **Dommages par accident et actes de vandalisme** couvre :
+- **Les dommages matériels directs** subis par le véhicule provoqués par un accident visé par la loi du 30 juillet 2003 relative à l'état de catastrophe technologique (Source 1 — MACIF auto)
+- **Les actes de vandalisme** (Source 3 — MACIF auto)
+
+## Conditions d'application
+
+Cette garantie s'applique :
+- **Dans les pays indiqués** dans la partie 21 « Territorialité des garanties »
+- **Dans les limites** figurant à la partie 19 « Tableau des montants maximums garantis »
+(Source 3 — MACIF auto)
+
+## Franchises applicables
+
+Une franchise supplémentaire peut s'ajouter à la franchise normale. Cette franchise supplémentaire s'applique totalement ou partiellement selon la part de responsabilité du conducteur (Source 2 — MACIF auto).
+
+## Important
+
+**Les exclusions spécifiques** à cette garantie figurent à la partie 20 « Exclusions communes à toutes les garanties » du contrat MACIF (Source 1 — MACIF auto).
+
+Pour connaître les montants exacts couverts et les exclusions détaillées, je vous recommande de consulter votre contrat complet, notamment les parties 19 et 20 mentionnées.",4060.159394997754,971,408,5,0.7026626467704773,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources fournies, mais elle ne couvre pas spécifiquement la garantie 'dommages tous accidents' qui inclut généralement tous les types de dommages matériels au véhicule, indépendamment de la responsabilité. La réponse se concentre sur 'dommages par accident et actes de vandalisme', ce qui est partiellement pertinent mais pas exhaustif pour la question posée. Les termes d'assurance sont utilisés correctement, mais la réponse manque de précision sur la couverture complète de la garantie 'dommages tous accidents'."
+Comment fonctionne le constat amiable en cas d'accident auto ?,auto,facile,claude-haiku-4-5-20251001,"# Le constat amiable en cas d'accident auto
+
+Selon la **MACIF** (contrat auto), le constat amiable est un document essentiel qui permet de déterminer la responsabilité de chacun en cas d'accident.
+
+## Étapes clés pour remplir le constat amiable
+
+La MACIF recommande de suivre ces 8 étapes :
+
+1. **Remplir le constat** avec précision dans sa rédaction
+2. **Noter les circonstances exactes** de l'accident et cocher les cases correspondantes
+3. **Indiquer les coordonnées** de l'autre conducteur, de son assureur et des témoins
+4. **Mettre en observation** ce qui n'a pu être précisé ailleurs (désaccord avec l'autre conducteur, précisions complémentaires)
+5. **Faire un croquis fidèle** immédiatement après l'accident (position des véhicules, bandes directionnelles, panneaux, etc.)
+6. **Indiquer précisément les dommages** consécutifs à l'accident
+7. **Indiquer le nombre de cases** cochées
+8. **Faire relire avant signature** par les 2 conducteurs (après séparation des feuillets, il est trop tard pour le modifier)
+
+## Point important
+
+**Seul le recto signé des 2 conducteurs a valeur de preuve** (Source : MACIF, contrat auto).
+
+De plus, la MACIF précise que vous devez **attendre son accord avant toute réparation ou remplacement** des éléments endommagés, car l'assureur doit pouvoir constater la réalité, les causes et l'étendue du sinistre.",3801.1967510028626,1088,434,5,0.6465749382972718,5,5,4,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, reprenant les étapes et les points importants mentionnés. Elle est pertinente car elle répond directement à la question posée sur le fonctionnement du constat amiable. Cependant, elle n'est pas totalement complète car elle omet de mentionner que le constat doit être envoyé à l'assureur sous 5 jours, un détail important pour la complétude. La précision assurantielle est excellente, avec une utilisation correcte des termes et concepts d'assurance."
+La garantie auto couvre-t-elle la conduite à l'étranger ?,auto,moyen,claude-haiku-4-5-20251001,"# Couverture auto à l'étranger
+
+Oui, la garantie auto couvre la conduite à l'étranger, mais avec des conditions qui varient selon l'assureur et le type de garantie.
+
+## Couverture géographique selon l'assureur
+
+**MACIF** : Les garanties s'appliquent dans les pays indiqués à la partie 21 « Territorialité des garanties » du contrat. Les garanties d'assistance au véhicule et aux personnes transportées sont accordées en France métropolitaine, Andorre, Monaco et dans les DROM (Guadeloupe, Guyane, Martinique, Mayotte, La Réunion), ainsi que dans d'autres territoires et pays selon les conditions du contrat. *(Source : MACIF — auto)*
+
+**MAIF** : Les garanties d'assistance au véhicule couvrent tous les pays d'Europe (y compris la zone européenne de la Russie jusqu'à l'Oural) ainsi que l'Algérie, le Maroc, la Tunisie, l'Égypte, la Jordanie, la Syrie, le Liban, Israël et la Turquie, indépendamment de la distance au domicile. *(Source : MAIF — auto)*
+
+## Important
+
+Pour les pays en dehors de ces zones, **cette information ne figure pas dans les documents indexés**. Je vous recommande de consulter la partie 21 « Territorialité des garanties » de votre contrat ou de contacter directement votre assureur pour connaître précisément les pays couverts.",4113.93574700196,1055,401,5,0.6252500295639039,3,3,3,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle mentionne des assureurs spécifiques (MACIF et MAIF) sans que les sources fournies ne les mentionnent explicitement, ce qui peut être considéré comme une imprécision. La réponse est partiellement pertinente car elle aborde la couverture à l'étranger mais ne répond pas directement à la question posée sur la garantie auto en général. La complétude est moyenne car elle couvre certains aspects de la couverture géographique mais manque de détails sur les limitations spécifiques des garanties. La précision assurantielle est correcte, car elle utilise des termes appropriés et mentionne la nécessité de vérifier les conditions spécifiques du contrat."
+Quelles sont les conditions de la garantie assistance auto en cas de panne ?,auto,moyen,claude-haiku-4-5-20251001,"# Conditions de la garantie assistance auto en cas de panne
+
+## Couverture générale
+
+Selon les contrats MAIF et MACIF, l'assistance en cas de panne couvre le **dépannage et le remorquage du véhicule**, quel que soit l'ancienneté de celui-ci.
+
+**Source :** MAIF — auto (Source 2)
+
+## Assistance panne 0 km
+
+Les deux assureurs proposent une garantie spécifique **« Assistance panne 0 km »** qui permet d'être dépanné partout, **même en bas de chez vous**, sans franchise kilométrique.
+
+- Chez **MACIF**, cette garantie est **automatiquement incluse en formule Confort** et peut être souscrite séparément en formule inférieure.
+- Chez **MAIF**, elle est incluse dans la formule au tiers économique.
+
+**Sources :** MAIF — auto (Source 2) ; MACIF — auto (Source 3)
+
+## Limitations importantes
+
+**Frais à charge de l'assuré :** Les frais de réparation du véhicule (pièces et main-d'œuvre) et le carburant restent **à la charge de l'assuré**.
+
+**Source :** MACIF — auto (Source 3)
+
+**Limite de couverture :** La garantie est limitée à **2 500 € maximum et à une seule prise en charge par année d'assurance**.
+
+**Source :** MACIF — auto (Source 5)
+
+**Exclusion :** L'assistance panne 0 km **n'est pas mise en œuvre pour les véhicules de collection**.
+
+**Source :** MAIF — auto (Source 4)
+
+## Contact pour bénéficier de l'assistance
+
+Pour MAIF : **0 800 875 875** (France métropolitaine) ou **+33 5 49 77 47 78** (depuis l'étranger), 24h/24.
+
+**Source :** MAIF — auto (Source 1)",4970.996922005725,885,514,5,0.6942062735557556,3,4,3,4,"La réponse du chatbot est globalement fidèle aux sources, mais il y a quelques imprécisions, notamment sur l'inclusion de l'assistance panne 0 km dans les différentes formules des assureurs. La réponse est pertinente car elle aborde les conditions de la garantie assistance auto en cas de panne, mais elle ne couvre pas tous les aspects mentionnés dans la réponse de référence, comme le véhicule de remplacement ou l'hébergement. La terminologie et les concepts d'assurance sont globalement corrects, mais il manque des détails sur les prestations spécifiques comme le rapatriement et l'hébergement."
+Le prêt de volant est-il couvert par l'assurance auto ?,auto,moyen,claude-haiku-4-5-20251001,"# Le prêt de volant et l'assurance auto
+
+Oui, le prêt de volant est couvert par l'assurance auto, mais sous certaines conditions.
+
+## Conditions de couverture
+
+Selon **MACIF (contrat auto)**, lorsque vous prêtez votre véhicule à un conducteur non désigné au contrat, la couverture s'applique. Cependant, une **franchise spécifique s'ajoute** si ce conducteur :
+- Est titulaire du permis de conduire depuis **moins de 2 ans**, ET
+- Est **responsable de l'accident**
+
+Cette franchise spécifique s'applique alors sur la totalité des indemnités responsabilité civile et dommages par accident.
+
+## À retenir
+
+Le prêt de volant n'est donc pas un sinistre exclu, mais il peut entraîner des conditions moins favorables (franchise majorée) si le conducteur emprunté est un jeune conducteur responsable de l'accident.
+
+**Source :** MACIF — Contrat auto — Article 32.1 ""Prêt de volant""",3318.3360350012663,975,280,5,0.5814751744270324,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, notamment l'article 32.1 qui mentionne les conditions spécifiques de franchise pour un conducteur non désigné au contrat. Elle est pertinente car elle répond directement à la question posée sur le prêt de volant et sa couverture par l'assurance auto. La réponse est complète, couvrant les conditions spécifiques et les implications d'un prêt de volant. Enfin, la terminologie et les concepts d'assurance sont utilisés correctement, sans erreurs."
+Comment résilier son assurance auto ?,auto,facile,claude-haiku-4-5-20251001,"# Comment résilier son assurance auto ?
+
+Sur la base des extraits fournis, voici les modalités de résiliation pour l'assurance auto :
+
+## Résiliation à l'expiration d'un délai
+
+Selon **MAIF (contrat auto)**, vous pouvez résilier votre contrat :
+- **À tout moment** à l'expiration d'un délai d'un an à compter de la première souscription
+- **Chaque année au 31 décembre** moyennant un préavis de deux mois
+
+## Résiliation en cas de changement de situation
+
+Toujours selon **MAIF (contrat auto)**, vous pouvez également résilier en cas de :
+- Changement de domicile
+- Changement de situation ou de régime matrimonial
+- Changement de profession
+- Cessation définitive d'activité professionnelle
+
+À condition que ces événements entraînent une réelle modification des risques assurés.
+
+## Résiliation en cas de cession du véhicule
+
+Selon **MACIF (contrat auto)**, en cas de cession du véhicule :
+- Le contrat est suspendu automatiquement à partir du lendemain, à 0 heure, du jour de la cession
+- Il peut être résilié moyennant un préavis de 10 jours
+- La résiliation doit être effectuée par l'intermédiaire de votre nouvel assureur pour maintenir la continuité de l'assurance obligatoire
+
+**Note** : Les modalités précises de notification de la résiliation (courrier, téléphone, etc.) ne sont pas détaillées dans les extraits relatifs à l'assurance auto fournis.",4177.477500998066,1034,418,5,0.6450937867164612,3,5,4,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle mentionne incorrectement MAIF et MACIF, alors que les sources ne précisent pas ces assureurs. La réponse est pertinente car elle répond directement à la question posée. Elle est assez complète, couvrant les principaux motifs de résiliation mentionnés dans les sources, mais elle omet de mentionner la possibilité de résiliation en cas de non-réception de l'avis d'échéance. La précision assurantielle est bonne, mais l'erreur sur les assureurs spécifiques affecte légèrement la note."
+Que se passe-t-il en cas d'accident avec un conducteur non assuré ?,auto,difficile,claude-haiku-4-5-20251001,"# Accident avec un conducteur non assuré
+
+Selon les extraits fournis, voici ce qui se passe en cas d'accident causé par un tiers non assuré :
+
+## Renonciation au recours
+
+**Source : MAAF — Contrat MRH**
+
+Si le responsable des dommages n'est pas assuré (c'est-à-dire s'il n'a pas de couverture d'assurance responsabilité civile) ou si son assureur ne lui accorde pas sa garantie, **MAAF renonce à exercer un recours à son encontre**. Cela signifie que l'assureur ne cherchera pas à se faire rembourser par le tiers responsable non assuré.
+
+## Prise en charge des dommages
+
+**Source : MAAF — Contrat MRH**
+
+MAAF s'engage à réclamer à l'amiable ou devant toute juridiction la réparation des dommages matériels et corporels causés à l'assuré, **dans la limite du plafond de la garantie Responsabilité civile du contrat**.
+
+## Point important
+
+L'assureur précise qu'**aucune reconnaissance de responsabilité, aucune transaction intervenant sans son accord ne lui est opposable**. Cela signifie que vous ne devez pas accepter un arrangement avec le tiers sans l'accord préalable de votre assureur.
+
+---
+
+**Note** : Les autres extraits fournis ne contiennent pas d'informations supplémentaires spécifiques à cette situation.",7741.804242999933,1155,386,5,0.6243280887603759,3,3,2,3,"La réponse du chatbot est globalement fidèle aux sources fournies, mais elle manque de précision sur le rôle du FGAO, qui est crucial dans le contexte d'un accident avec un conducteur non assuré. La pertinence est partielle car elle ne répond pas directement à la question posée, qui concerne spécifiquement les actions à entreprendre en cas d'accident avec un conducteur non assuré. La complétude est faible car elle ne couvre pas tous les aspects importants, notamment l'implication du FGAO. La précision assurantielle est correcte, mais l'absence de mention du FGAO est une lacune notable."
+La garantie bris de glace auto inclut-elle le toit panoramique ?,auto,difficile,claude-haiku-4-5-20251001,"# Réponse concernant la garantie bris de glace auto et le toit panoramique
+
+Non, la garantie bris de glace auto **n'inclut pas le toit panoramique**.
+
+Selon le contrat MACIF auto, les **pavillons panoramiques ouvrants ou fixes sont explicitement exclus** de la garantie bris de glace.
+
+En revanche, la garantie couvre les éléments suivants :
+- Le pare-brise
+- Les glaces latérales
+- La lunette arrière
+- Les projecteurs avant (phares, antibrouillards)
+- Les feux diurnes avant
+- **La lunette du toit ouvrant** (mais pas le pavillon panoramique)
+
+**Source :** MACIF — Contrat auto — Garantie Bris de glace (parties 5 et 2)",2449.350549999508,1113,210,5,0.6192660570144654,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, qui indiquent clairement que les pavillons panoramiques ouvrants ou fixes sont exclus de la garantie bris de glace. La réponse est pertinente car elle répond directement à la question posée concernant l'inclusion du toit panoramique dans la garantie. Elle est complète car elle mentionne également les éléments couverts par la garantie bris de glace, et elle utilise correctement la terminologie et les concepts d'assurance."
+Comment fonctionne l'indemnisation auto en cas de sinistre responsable ?,auto,moyen,claude-haiku-4-5-20251001,"# Indemnisation auto en cas de sinistre responsable
+
+Sur la base des documents fournis, voici le fonctionnement de l'indemnisation :
+
+## Prise en charge des dommages
+
+**Selon MACIF (contrat auto)**, lorsque vous êtes responsable du sinistre, l'assureur prend en charge les dommages subis par l'autre véhicule. Dans le cas d'un garage agréé, la Macif règle directement la facture du garage, à l'exception de la franchise qui reste à votre charge.
+
+## Calcul de l'indemnité pour votre véhicule
+
+**Selon MACIF (contrat auto)**, si vous êtes propriétaire du véhicule assuré au moment du sinistre, l'indemnité est calculée en fonction de l'âge du véhicule :
+
+- **Plus de 6 mois et jusqu'à 3 ans** : différence entre le prix d'acquisition et la valeur de remplacement
+- **Plus de 3 ans et jusqu'à 8 ans** : 30 % de la valeur de remplacement
+- **Plus de 8 ans** : 40 % de la valeur de remplacement
+
+## Point important
+
+Vous n'avez aucune avance de frais à réaliser si vous optez pour un garage agréé, puisque l'assureur règle directement la facture (déduction faite de la franchise).
+
+**Note** : Les délais précis d'indemnisation ne sont pas détaillés dans les extraits fournis pour l'assurance auto.",4300.314088999585,1148,396,5,0.628447437286377,3,3,3,3,"La réponse du chatbot est globalement fidèle aux sources fournies, mais elle manque de précision sur certains aspects clés de l'indemnisation en cas de sinistre responsable. Elle mentionne correctement que l'assureur prend en charge les dommages subis par l'autre véhicule et que la franchise reste à la charge de l'assuré, mais elle ne précise pas que cela dépend de la garantie souscrite (dommages tous accidents). De plus, elle omet de mentionner l'impact sur le coefficient bonus-malus, qui est un élément crucial en cas de sinistre responsable. Les délais d'indemnisation ne sont pas abordés, bien que cela soit mentionné dans les sources. Enfin, la terminologie est globalement correcte, mais l'absence de certains détails importants réduit la précision assurantielle."
+L'assurance auto couvre-t-elle les dommages sur un parking privé ?,auto,moyen,claude-haiku-4-5-20251001,"# Réponse concernant les dommages sur un parking privé
+
+Basé sur les extraits fournis, voici ce que je peux vous dire :
+
+## Couverture en cas de sinistre en stationnement
+
+Selon la **MAIF** (Source 4), les sinistres survenus à un véhicule en stationnement sont couverts dans certaines conditions :
+- Lorsqu'un **tiers non identifié** cause des dommages et que votre responsabilité n'est pas engagée
+- Lorsque le sinistre concerne uniquement certaines garanties spécifiques : **vol, incendie, bris de glace**
+
+Dans ces cas, aucune majoration de prime n'est appliquée.
+
+## Garanties disponibles
+
+La **MACIF** (Source 5) propose plusieurs garanties qui peuvent s'appliquer aux dommages : Dommages par accident et actes de vandalisme, Incendie, Vol, Bris de glace, ainsi que d'autres couvertures selon votre contrat.
+
+## Limitation importante
+
+**Cette information ne figure pas dans les documents indexés :** les détails complets concernant la couverture spécifique des parkings privés (franchises applicables, conditions d'indemnisation, exclusions éventuelles) ne sont pas précisés dans les extraits fournis.
+
+Je vous recommande de consulter l'intégralité de votre contrat ou de contacter directement votre assureur pour connaître les conditions exactes de couverture applicables à votre situation.",4665.026718997979,936,383,5,0.5911404609680175,3,3,3,4,"La réponse du chatbot est globalement fidèle aux sources fournies, mais elle manque de précision sur certains points. Elle mentionne correctement que les sinistres causés par un tiers non identifié ou relevant de certaines garanties spécifiques sont couverts, mais elle n'aborde pas directement la question des dommages sur un parking privé. La réponse est partiellement pertinente car elle ne répond pas directement à la question posée. En termes de complétude, elle couvre certains aspects mais omet des détails importants comme l'utilisation du constat amiable ou la garantie dommages tous accidents. La précision assurantielle est correcte, mais pourrait être améliorée en incluant des informations plus spécifiques sur les parkings privés."
+Quelle est la différence entre tiers et tous risques en auto ?,auto,facile,claude-haiku-4-5-20251001,"# Différence entre Tiers et Tous Risques en Auto
+
+Basé sur les extraits fournis, voici les différences de couverture :
+
+## Formule Tiers
+Cette information ne figure pas en détail dans les documents indexés. Seule une mention partielle apparaît dans la source MACIF qui définit ""Tiers"" comme ""Toute personne autre que l'assuré"" (Source 2 — MACIF), mais cela concerne la définition du terme plutôt que la formule elle-même.
+
+## Formule Tous Risques
+Selon la **MAIF** (Source 1), la formule ""tous risques économique"" vous protège **contre tous les dommages** et offre :
+- Une indemnisation en valeur d'achat pour les véhicules de moins de 6 mois
+- Une indemnisation améliorée pour les véhicules anciens
+- Un véhicule de prêt jusqu'à 7 jours en cas d'accident, 20 jours en cas de vol, et 7 jours en cas de panne
+
+La **MACIF** (Source 3) précise que la formule tous risques couvre notamment :
+- Les dommages par accident et actes de vandalisme
+- L'incendie, explosion, attentats
+- Le vol
+- Le bris de glace
+- Les événements climatiques et catastrophes naturelles
+
+**Limitation** : Les extraits fournis ne contiennent pas une comparaison complète et explicite entre les deux formules. Pour une réponse exhaustive sur les différences tiers/tous risques, je vous recommande de consulter directement votre contrat complet.",5413.3389170019655,1099,415,5,0.5452352881431579,3,3,3,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle manque de précision sur la définition de l'assurance au tiers, qui est pourtant une information clé pour répondre à la question. La pertinence est partielle car la réponse ne répond pas directement à la question posée, qui est de comparer les deux types d'assurance. La complétude est moyenne car elle mentionne certains aspects de l'assurance tous risques mais omet de détailler l'assurance au tiers. La précision assurantielle est correcte, mais pourrait être améliorée en expliquant clairement que l'assurance au tiers couvre principalement la responsabilité civile, ce qui est une information essentielle pour comprendre la différence entre les deux types d'assurance."
+Quels sont les délais de remboursement en complémentaire santé ?,sante,facile,claude-haiku-4-5-20251001,"# Délais de remboursement en complémentaire santé
+
+Selon les extraits fournis du contrat **AXA Complémentaire Santé Modulango**, les informations suivantes sont précisées :
+
+## Procédure de remboursement
+
+**[Source 2 — AXA — santé]** : Vous devez adresser ""le plus tôt possible"" les factures acquittées et détaillées au nom de l'assuré pour obtenir vos remboursements. Le règlement des prestations est toujours effectué en France et en euros.
+
+## Délai spécifique
+
+**Cette information ne figure pas dans les documents indexés.** Les extraits fournis ne précisent pas de délai exact de remboursement (par exemple : ""sous 15 jours"", ""sous 30 jours"", etc.). Seule l'indication de transmettre les documents ""le plus tôt possible"" est mentionnée.
+
+Pour connaître le délai précis de remboursement applicable à votre contrat AXA, je vous recommande de consulter l'intégralité de votre contrat ou de contacter directement votre assureur.",3211.096227998496,1002,289,5,0.6032418489456177,5,5,4,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, car elle indique clairement que les délais spécifiques de remboursement ne sont pas mentionnés dans les extraits. Elle est pertinente car elle répond directement à la question posée en expliquant l'absence d'information sur les délais précis. La complétude est légèrement inférieure car elle ne mentionne pas la réponse de référence qui indique un délai général de 48h à 5 jours ouvrés, mais cela n'était pas dans les sources fournies. La précision assurantielle est parfaite, car elle utilise correctement les termes et concepts d'assurance."
+Comment fonctionne le tiers payant en complémentaire santé ?,sante,facile,claude-haiku-4-5-20251001,"# Réponse concernant le tiers payant en complémentaire santé
+
+Cette information ne figure pas dans les documents indexés.
+
+Les extraits de contrats AXA fournis expliquent le fonctionnement général de la complémentaire santé ModulANGO (remboursement du reste à charge, bases de remboursement, etc.), mais ils ne contiennent aucune information spécifique sur le mécanisme du tiers payant.
+
+Pour obtenir une réponse précise sur les conditions d'application du tiers payant dans votre contrat complémentaire santé, je vous recommande de :
+- Consulter l'intégralité de votre contrat d'assurance
+- Contacter directement votre assureur AXA
+- Vous rapprocher de votre courtier ou agent d'assurance",2719.7617949932464,950,205,5,0.5610835075378418,5,4,3,5,"La réponse du chatbot est fidèle aux sources fournies, car elle indique correctement que les documents ne contiennent pas d'informations spécifiques sur le tiers payant. Elle est pertinente car elle guide l'utilisateur vers des actions concrètes pour obtenir l'information manquante. Cependant, elle n'est pas complète car elle ne fournit pas d'explication générale sur le tiers payant, qui aurait pu être utile même sans être explicitement mentionnée dans les sources. La précision assurantielle est parfaite, car elle ne contient aucune erreur conceptuelle."
+Que couvre une complémentaire santé pour les soins dentaires ?,sante,moyen,claude-haiku-4-5-20251001,"# Couverture dentaire en complémentaire santé
+
+Selon les extraits fournis, voici ce que couvre une complémentaire santé pour les soins dentaires :
+
+## Consultations et soins dentaires
+
+**AXA Santé** prend en charge les frais de consultation, de prévention et de soins dentaires, à condition que la mention « Consultation et soins dentaires » soit portée dans vos Conditions personnelles (Source 2).
+
+## Prévention dentaire
+
+Un **détartrage annuel complet sus- et sous-gingival** est pris en charge au titre de la garantie Dentaire, effectué en deux séances maximum (Source 1).
+
+## Prothèses, implants et bridges
+
+**AXA Santé** peut prendre en charge les frais de prothèses, implants, bridges et appareils amovibles dentaires, à condition que la mention « Prothèses, implants, bridges, appareils amovibles » soit portée dans vos Conditions personnelles (Source 2).
+
+Il est important de noter que l'implantologie n'est pas remboursée par l'assurance maladie obligatoire, mais peut être prise en charge par certaines complémentaires santé (Source 5).
+
+## Soins à l'étranger
+
+**AXA Santé** prend en charge les soins dentaires à l'étranger lorsqu'ils sont eux-mêmes pris en charge par la Sécurité sociale française, notamment lors d'une hospitalisation d'urgence dans l'Espace Économique Européen ou en Suisse (Source 1).
+
+**Important** : Les garanties exactes dépendent de votre contrat spécifique et des mentions portées dans vos Conditions personnelles.",10431.375143998594,1006,439,5,0.5474939942359924,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant les consultations, soins, prévention, prothèses, implants, et soins à l'étranger, conformément aux extraits. Elle est pertinente car elle répond directement à la question posée sur la couverture dentaire par une complémentaire santé. La réponse est complète, couvrant tous les aspects mentionnés dans les sources, y compris les conditions spécifiques requises pour la couverture. Enfin, la terminologie et les concepts d'assurance sont utilisés correctement, sans erreurs."
+Comment fonctionne le contrat responsable en complémentaire santé ?,sante,moyen,claude-haiku-4-5-20251001,"# Réponse concernant le contrat responsable en complémentaire santé
+
+Cette information ne figure pas dans les documents indexés.
+
+Les extraits fournis du contrat **AXA Complémentaire Santé Modulango** ne contiennent aucune information spécifique sur le fonctionnement d'un ""contrat responsable"" en complémentaire santé.
+
+Les documents disponibles décrivent plutôt :
+- L'objet général du contrat (remboursement total ou partiel des dépenses de santé)
+- Les types de contrats proposés (individuel ou de groupe à adhésion facultative)
+- Les catégories de soins couverts (soins médicaux, chirurgicaux, hospitaliers pris en charge par le régime obligatoire)
+
+Pour obtenir des informations précises sur les caractéristiques et le fonctionnement d'un contrat responsable, je vous recommande de consulter directement votre documentation contractuelle complète ou de contacter AXA.",3814.436526001373,1100,246,5,0.5828783392906189,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, car elle indique clairement que les informations sur le contrat responsable ne sont pas présentes dans les documents indexés. Elle est pertinente car elle répond directement à la question en précisant l'absence d'information spécifique sur le contrat responsable dans les sources. La réponse est complète car elle couvre tous les aspects de la question en expliquant ce qui est et n'est pas couvert par les documents fournis. Enfin, la précision assurantielle est parfaite, car le chatbot utilise correctement les termes et concepts d'assurance, et recommande de consulter la documentation contractuelle complète pour des informations spécifiques sur le contrat responsable."
+Quels sont les délais de carence en mutuelle santé ?,sante,moyen,claude-haiku-4-5-20251001,"# Délais de carence en mutuelle santé
+
+Sur la base des extraits fournis, voici ce que je peux vous communiquer :
+
+## Information disponible
+
+**Source 1 (AXA — Santé)** mentionne l'existence d'un **délai d'attente** défini comme ""la période pendant laquelle nous ne prenons pas en charge les soins pratiqués. Elle débute à partir de la date d'effet des garanties.""
+
+Cependant, cette source ne précise pas la durée spécifique de ce délai d'attente.
+
+## Information manquante
+
+**Cette information ne figure pas complètement dans les documents indexés.** Les extraits fournis ne détaillent pas :
+- La durée exacte du délai de carence/d'attente en mutuelle santé
+- Les éventuelles variations selon le type de soins
+- Les conditions spécifiques d'application
+
+Pour connaître précisément les délais de carence applicables à votre contrat de mutuelle santé, je vous recommande de consulter l'intégralité de vos conditions générales ou de contacter directement votre assureur.",3119.219255000644,1048,282,5,0.5834938049316406,5,5,3,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, car elle ne prétend pas avoir des informations qui ne sont pas présentes dans les extraits. Elle est pertinente car elle répond directement à la question posée en expliquant ce qu'est un délai de carence et en notant l'absence de détails spécifiques dans les sources. Cependant, la complétude est partielle car elle ne fournit pas d'informations supplémentaires sur les délais de carence typiques, comme mentionné dans la réponse de référence. La précision assurantielle est excellente, car les termes et concepts utilisés sont corrects."
+"La mutuelle couvre-t-elle la médecine douce (ostéopathie, acupuncture) ?",sante,moyen,claude-haiku-4-5-20251001,"# Couverture de la médecine douce
+
+Oui, la médecine douce est couverte, sous certaines conditions.
+
+## Selon AXA Complémentaire Santé MODULANGO
+
+**AXA prend en charge les prestations de médecine douce suivantes :**
+- Ostéopathie
+- Chiropractie
+- Acupuncture
+- Pédicure-Podologie
+
+*(Source : AXA — Santé — Section 2.6.4)*
+
+**Important :** Cette garantie n'est acquise que **si elle est mentionnée dans vos Conditions personnelles**. Cela signifie que vous devez vérifier votre contrat individuel pour confirmer que cette couverture vous a été souscrite.
+
+*(Source : AXA — Santé — Section 2.6)*
+
+## Information complémentaire
+
+AXA précise également que les consultations de médecine douce font partie des garanties qu'elle peut prendre en charge même si elles ne sont pas remboursées par votre régime obligatoire.
+
+*(Source : AXA — Santé)*
+
+**Conseil :** Je vous recommande de consulter vos Conditions personnelles ou de contacter directement AXA pour vérifier si cette garantie figure dans votre contrat spécifique.",3377.365420004935,896,326,5,0.543810224533081,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, mentionnant précisément les types de médecine douce couverts (ostéopathie, chiropractie, acupuncture, pédicure-podologie) et les conditions de couverture (mention dans les Conditions personnelles). Elle est directement pertinente à la question posée, couvrant tous les aspects nécessaires pour comprendre la couverture de la médecine douce par la mutuelle. Les termes et concepts d'assurance sont utilisés correctement, notamment en précisant que la couverture dépend des Conditions personnelles et peut être prise en charge même sans remboursement par le régime obligatoire."
+Comment résilier une mutuelle santé ?,sante,facile,claude-haiku-4-5-20251001,"# Résiliation d'une mutuelle santé
+
+Je dois vous informer que **les extraits fournis ne contiennent pas d'informations spécifiques sur la résiliation d'une mutuelle santé**.
+
+Les documents indexés traitent principalement de :
+- Contrats d'assurance automobile (MAIF, MACIF)
+- Contrats d'assurance multirisques habitation (MAAF, Harmonie Mutuelle)
+
+Bien qu'**Harmonie Mutuelle** soit présente dans les sources, l'extrait fourni ne détaille que partiellement les modalités de résiliation et ne couvre pas spécifiquement une offre de mutuelle santé.
+
+## Conseil
+
+Pour connaître les conditions exactes de résiliation de votre mutuelle santé, je vous recommande de :
+- Consulter directement votre contrat de mutuelle
+- Contacter votre assureur ou votre mutuelle
+- Vérifier les conditions générales spécifiques à votre offre santé",3063.7810910047847,1059,247,5,0.5902755856513977,1,1,1,1,"La réponse du chatbot est incorrecte car elle affirme que les extraits ne contiennent pas d'informations sur la résiliation d'une mutuelle santé, alors que les sources fournissent des informations générales sur la résiliation de contrats d'assurance, y compris des mutuelles. La réponse est hors sujet par rapport à la question posée et ne couvre pas les aspects essentiels de la résiliation d'une mutuelle santé. De plus, elle ne fait pas usage correct des termes et concepts d'assurance, notamment en omettant des informations clés comme la possibilité de résiliation après un an ou en cas de changement de situation."
+"Que signifie 100%, 200%, 300% de la base de remboursement SS ?",sante,facile,claude-haiku-4-5-20251001,"# Réponse concernant les pourcentages de remboursement
+
+Cette information ne figure pas dans les documents indexés.
+
+Les extraits fournis mentionnent que les garanties d'AXA Santé sont ""exprimées en pourcentage"" et qu'elles sont ""prises en charge sur la Base de Remboursement de la Sécurité sociale française"" (Source 4 — AXA Santé), mais ils ne précisent pas ce que signifient concrètement les pourcentages comme 100%, 200% ou 300% de la base de remboursement SS.
+
+Pour comprendre le fonctionnement exact de ces pourcentages dans votre contrat spécifique, je vous recommande de consulter vos **Conditions personnelles** ou de contacter directement votre assureur AXA.",2699.473657005001,949,201,5,0.49007946252822876,5,5,3,5,"La réponse du chatbot est fidèle aux sources fournies, car elle indique correctement que les informations spécifiques sur les pourcentages de remboursement ne sont pas présentes dans les documents. Elle est pertinente car elle répond directement à la question en indiquant l'absence d'information et en suggérant de consulter les conditions personnelles ou de contacter l'assureur pour plus de détails. Cependant, la réponse n'est pas complète car elle ne fournit pas d'explication générale sur ce que signifient les pourcentages de remboursement par rapport à la base de la Sécurité sociale, ce qui est une information standard dans le domaine de l'assurance. La précision assurantielle est correcte, car elle ne contient pas d'erreurs conceptuelles."
+La complémentaire santé est-elle obligatoire en entreprise ?,sante,facile,claude-haiku-4-5-20251001,"# Réponse concernant l'obligation de la complémentaire santé en entreprise
+
+Cette information ne figure pas dans les documents indexés.
+
+Les extraits fournis du contrat **AXA Complémentaire Santé MODULANGO** précisent que votre contrat peut être soit **individuel, soit de groupe à adhésion facultative** (Source 2), mais ils ne traitent pas de l'obligation légale d'une complémentaire santé en entreprise.
+
+Pour obtenir une réponse complète à votre question sur les obligations légales en matière de complémentaire santé en entreprise, je vous recommande de :
+- Consulter votre employeur ou votre service RH
+- Contacter directement AXA
+- Vous rapprocher d'un organisme comme l'URSSAF ou un conseil en droit du travail",3232.408538002346,1098,209,5,0.5110814571380615,5,3,3,3,"La réponse du chatbot est fidèle aux sources fournies, car elle indique correctement que les documents ne traitent pas de l'obligation légale d'une complémentaire santé en entreprise. Cependant, elle n'est que partiellement pertinente et complète, car elle ne répond pas directement à la question posée, qui concerne l'obligation légale, et ne mentionne pas l'Accord National Interprofessionnel (ANI) de 2016. En termes de précision assurantielle, la réponse est globalement correcte, mais elle manque d'informations clés sur la législation actuelle."
+Comment fonctionne la portabilité de la mutuelle d'entreprise ?,sante,moyen,claude-haiku-4-5-20251001,"Je suis désolé, mais **cette information ne figure pas dans les documents indexés**.
+
+Les extraits de contrats d'assurance fournis (provenant de Harmonie Mutuelle, MACSF, MACIF et MAAF) ne contiennent aucune information concernant la portabilité de la mutuelle d'entreprise.
+
+Pour obtenir une réponse précise sur ce sujet, je vous recommande de :
+- Consulter directement votre contrat de mutuelle d'entreprise complet
+- Contacter votre gestionnaire de contrat ou votre assureur
+- Vous rapprocher de votre service RH ou de votre syndicat",2236.5823139989516,1091,162,5,0.4757856845855713,5,5,3,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, car il indique clairement que l'information demandée n'est pas présente dans les documents indexés. La réponse est pertinente car elle adresse directement la question posée en expliquant l'absence d'information. Cependant, elle n'est pas complète car elle ne fournit pas d'explication sur le fonctionnement de la portabilité de la mutuelle d'entreprise, bien que cela soit justifié par l'absence de données dans les sources. La précision assurantielle est correcte, car le chatbot recommande des actions appropriées pour obtenir l'information manquante."
+Peut-on cumuler deux complémentaires santé ?,sante,difficile,claude-haiku-4-5-20251001,"**Réponse :**
+
+Cette information ne figure pas dans les documents indexés.
+
+Les extraits de contrats AXA Complémentaire Santé Modulango fournis ne traitent pas de la possibilité de cumuler deux complémentaires santé. Ils décrivent principalement l'objet du contrat, les garanties proposées et les modalités de remboursement, mais ne couvrent pas cette question spécifique.
+
+Pour obtenir une réponse précise sur le cumul de complémentaires santé, je vous recommande de :
+- Consulter l'intégralité de vos conditions générales
+- Contacter directement AXA ou votre assureur
+- Vous rapprocher de votre organisme de Sécurité sociale",2462.8284069985966,1063,190,5,0.5443493247032165,5,5,3,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, car elle indique que l'information demandée n'est pas présente dans les documents. Elle est pertinente car elle répond directement à la question en expliquant l'absence d'information dans les sources. Cependant, elle n'est pas complète car elle ne fournit pas d'information générale sur le cumul de complémentaires santé, qui est une connaissance standard en assurance. La précision assurantielle est parfaite, car elle ne contient aucune erreur conceptuelle."
+Quelle est la différence entre assurance et mutuelle santé ?,sante,facile,claude-haiku-4-5-20251001,"# Différence entre assurance et mutuelle santé
+
+Cette information ne figure pas dans les documents indexés.
+
+Les extraits fournis ne contiennent pas de comparaison explicite entre les concepts d'assurance et de mutuelle santé. Ils présentent uniquement :
+
+- **Un exemple de mutuelle** : MAIF (Mutuelle Assurance des Instituteurs de France), qui propose une assurance automobile et fonctionne selon un modèle où les sociétaires sont à la fois assureurs et assurés (Source 2 — MAIF).
+
+- **Un exemple d'assurance complémentaire santé** : AXA avec son contrat MODULANGO, qui propose un remboursement total ou partiel des dépenses de santé (Source 3 — AXA).
+
+Cependant, les extraits ne détaillent pas les différences structurelles, juridiques ou fonctionnelles entre ces deux types d'organismes.
+
+Pour obtenir une réponse complète à votre question, je vous recommande de consulter les conditions générales complètes de vos contrats ou de contacter directement votre assureur.",3566.598747995158,1112,274,5,0.46340755224227903,5,3,2,4,"La réponse du chatbot est fidèle aux sources fournies, car elle indique correctement que les documents ne contiennent pas d'informations explicites sur la différence entre assurance et mutuelle santé. Cependant, la pertinence est partiellement atteinte car la réponse ne répond pas directement à la question posée, mais explique plutôt ce qui est absent des sources. La complétude est faible car la réponse ne couvre pas tous les aspects de la question, notamment les différences structurelles et juridiques entre assurance et mutuelle santé. La précision assurantielle est globalement correcte, mais aurait pu être améliorée en mentionnant les distinctions entre les régimes juridiques des assureurs et des mutuelles, comme indiqué dans la réponse de référence."
+Quelles sont les différences entre assurance MRH et assurance auto en termes de franchise ?,transversal,moyen,claude-haiku-4-5-20251001,"Je ne peux pas répondre à votre question sur les différences entre assurance MRH (Multirisques Habitation) et assurance auto en termes de franchise.
+
+**Raison :** Les extraits de contrats fournis concernent **uniquement l'assurance automobile** (MACIF et MAIF). Aucun document relatif à l'assurance MRH n'est présent dans les sources indexées.
+
+Pour obtenir une comparaison complète entre ces deux types d'assurance, il faudrait disposer d'extraits de contrats MRH, ce qui n'est pas le cas ici.
+
+Si vous avez des questions spécifiques sur les franchises en assurance auto (MACIF ou MAIF), je serais ravi de vous aider en me basant sur les documents disponibles.",2849.9843070021598,920,199,5,0.5902413249015808,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, car elle indique clairement que les documents disponibles ne concernent que l'assurance auto et non l'assurance MRH. Elle est pertinente car elle répond directement à la question en expliquant pourquoi une comparaison ne peut pas être faite avec les informations disponibles. La réponse est complète car elle couvre tous les aspects de la question en précisant le manque de données sur l'assurance MRH. Enfin, la précision assurantielle est parfaite, car le chatbot utilise correctement les termes et concepts d'assurance, notamment en expliquant le besoin de documents spécifiques pour une comparaison."
+Comment fonctionne la subrogation entre assureurs MRH et auto ?,transversal,difficile,claude-haiku-4-5-20251001,"# Réponse concernant la subrogation entre assureurs MRH et auto
+
+**Cette information ne figure pas dans les documents indexés.**
+
+Les extraits de contrats fournis concernent exclusivement l'assurance automobile MAIF. Ils expliquent le mécanisme de subrogation dans le cadre de contrats auto (responsabilité civile automobile, assistance véhicule, etc.), mais ne traitent pas :
+
+- De l'assurance MRH (Multirisques Habitation)
+- Des interactions ou mécanismes de subrogation entre un assureur MRH et un assureur auto
+
+Pour obtenir une réponse précise sur la subrogation entre assureurs MRH et auto, vous devriez consulter :
+- Les conditions générales de votre contrat MRH
+- Les conditions générales de votre contrat auto
+- Directement votre assureur ou courtier",3311.166243001935,1065,220,5,0.6179545521736145,5,4,3,4,"La réponse du chatbot est fidèle aux sources fournies, car elle indique correctement que les documents ne traitent pas de la subrogation entre assureurs MRH et auto. La pertinence est bonne car le chatbot explique pourquoi il ne peut pas répondre directement à la question avec les informations disponibles. Cependant, la complétude est moyenne car il ne mentionne pas les conventions IRSA et CIDRE qui sont pertinentes pour la question posée. La précision assurantielle est correcte, mais pourrait être améliorée en mentionnant ces conventions qui sont couramment utilisées dans le secteur pour gérer les recours entre assureurs."
+Quels sont les droits de l'assuré en cas de désaccord avec l'expertise ?,transversal,difficile,claude-haiku-4-5-20251001,"# Vos droits en cas de désaccord avec l'expertise
+
+En cas de désaccord avec les conclusions de l'expertise, vous disposez de plusieurs droits selon votre contrat :
+
+## Droit à une contre-expertise
+
+**Chez MAIF (contrats auto)** : Vous avez la possibilité de saisir un autre expert de votre choix afin qu'il procède à une contre-expertise. L'expert mandaté par MAIF et votre expert se rencontrent pour garantir le caractère contradictoire de la procédure. **Chaque partie paie les frais et honoraires de son expert** (Source 1 — MAIF — auto).
+
+## Procédure en cas de désaccord persistant
+
+**Chez Harmonie Mutuelle (contrats MRH)** : En cas de contestation, chacune des parties choisit un expert. Si les experts désignés ne parviennent pas à s'entendre, la désignation d'un troisième expert est effectuée par le Président du Tribunal judiciaire du lieu du sinistre (Source 5 — Harmonie Mutuelle — mrh).
+
+## Autres recours
+
+**Chez MAIF** : En cas de désaccord sur les conditions de mise en œuvre du contrat, vous pouvez recourir à une mesure d'arbitrage, sous réserve du droit d'intenter une action en justice (Source 4 — MAIF — auto).
+
+De plus, MAIF met à votre disposition un dispositif de règlement des litiges pour tout mécontentement sur l'application du contrat (Source 3 — MAIF — auto).",3441.6488139977446,979,406,5,0.6991706728935242,3,4,4,3,"La réponse du chatbot est globalement fidèle aux sources, mais elle mentionne des détails spécifiques à MAIF et Harmonie Mutuelle qui ne sont pas explicitement présents dans les sources fournies, ce qui affecte la fidélité. La pertinence est bonne car la réponse aborde les droits de l'assuré en cas de désaccord avec l'expertise. La complétude est également bonne, car elle couvre les principaux aspects de la procédure de désaccord, y compris la contre-expertise et l'arbitrage. Cependant, la précision assurantielle est moyenne car elle introduit des éléments spécifiques à des contrats qui ne sont pas mentionnés dans les sources, ce qui peut induire en erreur sur la généralité des droits de l'assuré."
+Quel est l'impact de la loi Hamon sur les contrats d'assurance ?,transversal,facile,claude-haiku-4-5-20251001,"# Impact de la loi Hamon sur les contrats d'assurance
+
+Sur la base des extraits fournis, voici ce qui est mentionné concernant la loi Hamon :
+
+## Modalités de résiliation
+
+Selon **MACSF (contrat MRH)**, la loi Hamon (article L. 113-15-2 du Code des assurances) impose que **la résiliation doit être effectuée par lettre recommandée, y compris électronique, par le nouvel assureur**.
+
+## Limitations des informations disponibles
+
+Les extraits de contrats fournis ne détaillent pas les autres impacts de la loi Hamon. Pour obtenir une vision complète des effets de cette loi sur vos contrats d'assurance (notamment concernant les délais de résiliation, les droits de l'assuré, ou les conditions de changement d'assureur), **cette information ne figure pas dans les documents indexés**.
+
+Je vous recommande de consulter directement votre contrat d'assurance complet ou de contacter votre assureur pour connaître tous les droits et obligations que la loi Hamon vous confère.",3196.6399680022732,979,281,5,0.5592181205749511,5,4,3,4,"La réponse du chatbot est fidèle aux sources fournies, mentionnant correctement l'article L. 113-15-2 du Code des assurances concernant la résiliation par lettre recommandée. Cependant, elle n'aborde pas tous les aspects de la loi Hamon, notamment la possibilité de résilier à tout moment après la première année, ce qui est un point clé de la loi. La pertinence est bonne car elle répond à la question posée, mais elle manque de détails pour être complète. La précision assurantielle est correcte, mais pourrait être améliorée en incluant plus d'informations sur les droits de résiliation."
+Comment fonctionne la prescription en assurance ?,transversal,difficile,claude-haiku-4-5-20251001,"# Comment fonctionne la prescription en assurance
+
+## Définition et délai général
+
+La prescription est le délai au-delà duquel aucune action n'est plus recevable. **Selon MAIF (assurance auto) et AXA (assurance santé), toute action dérivant d'un contrat d'assurance est prescrite par 2 ans à compter de l'événement qui lui donne naissance.**
+
+Toutefois, **ce délai ne court que du jour où vous ou l'assureur avez eu connaissance du sinistre** (Source : MAIF — auto).
+
+## Exceptions : délai de 10 ans
+
+Il existe des cas où la prescription est allongée à **10 ans** :
+
+- **En assurance auto (MAIF)** : pour l'application de la garantie dommages corporels en cas de décès, au bénéfice des ayants droit
+- **En assurance vie et accidents (MAAF)** : lorsque le bénéficiaire est une personne distincte du souscripteur, ou lorsque les bénéficiaires sont les ayants droit de l'assuré décédé
+
+## Interruption de la prescription
+
+La prescription peut être interrompue dans les cas suivants (Source : Harmonie Mutuelle — MRH) :
+
+- **Désignation d'un expert après un sinistre**
+- **Envoi d'une lettre recommandée avec accusé de réception**, soit par l'assureur (en cas de non-paiement de prime), soit par l'assuré (au sujet du règlement de l'indemnité)
+- **Par des causes d'interruptions de droit commun** prévues par le Code civil",4388.274183002068,980,426,5,0.6054206967353821,3,5,4,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle mentionne des assureurs spécifiques (MAIF, AXA, MAAF) qui ne sont pas présents dans les sources fournies, ce qui constitue une imprécision. La réponse est pertinente et répond directement à la question posée. Elle couvre bien les aspects principaux de la prescription en assurance, y compris les délais généraux, les exceptions et les interruptions, mais elle pourrait être plus exhaustive en mentionnant toutes les causes d'interruption de prescription. Les concepts d'assurance sont bien maîtrisés, mais l'inclusion incorrecte des noms d'assureurs spécifiques affecte légèrement la précision assurantielle."
+Quelles sont les obligations de l'assuré en matière de déclaration de risque ?,transversal,moyen,claude-haiku-4-5-20251001,"# Obligations de l'assuré en matière de déclaration de risque
+
+## À la souscription du contrat
+
+Selon **MAIF (contrat auto)**, vous devez :
+- **Répondre exactement aux questions posées** par l'assureur pour lui permettre de connaître et d'apprécier le risque à assurer
+- **Fournir tous les documents justificatifs** demandés par l'assureur
+- **Déclarer l'identité du conducteur principal** du véhicule ainsi que les autres assurances contractées antérieurement couvrant les mêmes risques
+
+## En cours de contrat
+
+**MAIF (contrat auto)** précise que vous devez déclarer dans un délai de **15 jours** :
+- Les circonstances nouvelles qui ont pour conséquence d'aggraver les risques ou d'en créer de nouveaux
+- Tout changement de profession
+- Tout changement de conducteur principal du véhicule assuré
+- Toute modification de l'usage du véhicule assuré
+- L'aliénation (vente) d'un véhicule assuré
+
+## En cas de sinistre
+
+**MAIF (contrat auto)** exige de :
+- **Déclarer tout événement susceptible de mettre en jeu une garantie** dans les **5 jours ouvrés** à compter de la date à laquelle vous en avez pris connaissance
+- En cas de vol ou tentative de vol : déposer plainte auprès des autorités compétentes et fournir le récépissé
+
+## Conséquences du non-respect
+
+**MAAF (contrat MRH)** indique que le non-respect de ces obligations expose l'assuré aux sanctions prévues par les articles L 113-8 et L 113-9 du code des assurances.",3697.792077997292,998,470,5,0.6725338220596313,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, reprenant les obligations de l'assuré à la souscription, en cours de contrat, et en cas de sinistre. Elle est pertinente car elle répond directement à la question posée sur les obligations de déclaration de risque. La réponse est complète, couvrant tous les aspects mentionnés dans les sources, y compris les conséquences du non-respect des obligations. Enfin, la précision assurantielle est excellente, avec une utilisation correcte des termes et concepts d'assurance."
+Le devoir de conseil de l'assureur s'applique-t-il aux contrats en ligne ?,transversal,difficile,claude-haiku-4-5-20251001,"# Réponse concernant le devoir de conseil en ligne
+
+Cette information ne figure pas dans les documents indexés.
+
+Les extraits fournis traitent des règles applicables aux **opérations d'assurance à distance** (Sources 1 et 2 — AXA Santé), mais ils ne mentionnent pas explicitement le **devoir de conseil de l'assureur** ni son application spécifique aux contrats en ligne.
+
+Les sources disponibles abordent plutôt :
+- Les conditions de vente à distance (utilisation exclusive de techniques de communication à distance)
+- Les obligations de l'assuré lors de la souscription (Source 4 — MAIF Auto)
+
+Pour obtenir une réponse précise sur le devoir de conseil applicable aux contrats en ligne, je vous recommande de consulter directement votre contrat ou de contacter votre assureur.",3804.5933449975564,1000,212,5,0.593469762802124,5,3,3,3,"La réponse du chatbot est fidèle aux sources fournies, car elle indique correctement que les documents ne mentionnent pas explicitement le devoir de conseil pour les contrats en ligne. Cependant, elle n'est que partiellement pertinente et complète, car elle ne répond pas directement à la question posée sur le devoir de conseil, mais plutôt sur les opérations d'assurance à distance. En termes de précision assurantielle, la réponse est globalement correcte, mais elle manque de détails sur le devoir de conseil, qui est un concept clé en assurance."
+Comment fonctionne la convention IRSA entre assureurs auto ?,transversal,difficile,claude-haiku-4-5-20251001,"Je ne peux pas répondre à votre question sur la convention IRSA entre assureurs auto.
+
+**Cette information ne figure pas dans les documents indexés.**
+
+Les extraits de contrats d'assurance fournis (provenant d'AXA, MAIF et MACIF) traitent de sujets tels que :
+- La réduction d'indemnité en cas de déclaration incomplète des risques
+- Les conditions de résiliation des contrats
+- La suspension automatique en cas de cession de véhicule
+
+Cependant, aucun de ces documents n'aborde le fonctionnement de la convention IRSA (Indemnisation et Recours en cas de Sinistre Auto).
+
+Pour obtenir des informations précises sur ce sujet, je vous recommande de contacter directement votre assureur auto ou de consulter la documentation officielle relative aux conventions entre assureurs.",2557.153390996973,677,219,5,0.5297109127044678,5,5,5,5,"La réponse du chatbot est parfaitement fidèle aux sources fournies, car elle indique clairement que l'information demandée n'est pas présente dans les documents indexés. Elle est pertinente car elle répond directement à la question en expliquant pourquoi elle ne peut pas être traitée. La réponse est complète car elle couvre tous les aspects de la question en mentionnant les sujets abordés dans les documents et en suggérant des alternatives pour obtenir l'information. Enfin, la précision assurantielle est parfaite car le chatbot ne fait aucune erreur conceptuelle et conseille de consulter des sources appropriées pour des informations sur la convention IRSA."
+Quelle est la différence entre valeur à neuf et valeur vénale en assurance ?,transversal,moyen,claude-haiku-4-5-20251001,"# Différence entre valeur à neuf et valeur vénale
+
+## Valeur vénale
+
+La **valeur vénale** est la valeur marchande du bien au jour du sinistre. Selon la **MAIF (assurance auto)**, il s'agit du ""prix pratiqué pour un objet équivalent sur le marché de la revente ou, à défaut, valeur déterminée par expertise.""
+
+Pour l'immobilier, la **MAAF (assurance multirisque habitation)** précise que la valeur vénale correspond à la ""valeur de vente des bâtiments au jour du sinistre, calculée en fonction du marché de l'immobilier.""
+
+## Valeur à neuf
+
+La **valeur à neuf** correspond au coût de remplacement du bien dans son état neuf, **avec déduction de la vétusté**. Selon **Harmonie Mutuelle (assurance multirisque habitation)**, le mobilier contenu dans les dépendances est ""estimé en Valeur à neuf, déduction faite de la Vétusté.""
+
+## Différence clé
+
+La principale différence réside dans la **déduction de la vétusté** :
+- **Valeur à neuf** : prix de remplacement du bien neuf, diminué de la vétusté (dépréciation due à l'usage ou l'ancienneté)
+- **Valeur vénale** : prix réel du bien d'occasion sur le marché, qui reflète déjà son état actuel
+
+Selon la **MAIF (assurance auto)**, les biens précieux sont indemnisés en valeur vénale et non en valeur à neuf.",4015.7645530052832,1095,418,5,0.5999686360359192,3,5,3,4,"La réponse du chatbot est globalement fidèle aux sources, mais elle contient quelques imprécisions. Par exemple, elle mentionne que la valeur à neuf inclut la déduction de la vétusté, ce qui est incorrect selon la réponse de référence. La pertinence est élevée car la réponse traite directement de la différence entre valeur à neuf et valeur vénale. Cependant, la complétude est moyenne car elle ne mentionne pas que la valeur à neuf est généralement une option plus coûteuse et avantageuse, comme indiqué dans la réponse de référence. La précision assurantielle est bonne, mais pas parfaite, en raison de l'erreur sur la vétusté."

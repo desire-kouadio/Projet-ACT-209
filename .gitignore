@@ -1,0 +1,28 @@
+# Environment
+.env
+.env.*
+venv/
+__pycache__/
+*.py[cod]
+
+# Data & models
+data/raw/
+*.db
+*.sqlite
+
+# ChromaDB
+chroma_db/
+*.chroma
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+~$*
+
+# IDEs
+.vscode/
+.idea/
+
+docs/

@@ -1,6 +1,6 @@
 # Projet ACT 209
 
-Système de recherche et de génération augmentée par récupération (RAG) avec interface Streamlit, conçu pour l'analyse et l'interrogation de documents PDF.
+Système de recherche et de génération augmentée par récupération (RAG) avec interface Streamlit, conçu pour l'analyse et l'interrogation de documents PDF plus precisement de contrats d'assurance.
 
 ## Fonctionnalités
 
